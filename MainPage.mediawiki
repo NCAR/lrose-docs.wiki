@@ -84,7 +84,7 @@ In the current release, the following tools are available:
 
 ==== Convert ====
 
-* '''[http://wiki.lrose.net/index.php/RadxPrint RadxPrint]''' - Query files to determine properties and support by the Radx engine
+* '''[https://github.com/NCAR/lrose-docs/wiki/RadxPrint RadxPrint]''' - Query files to determine properties and support by the Radx engine
 * '''[http://wiki.lrose.net/index.php/RadxConvert RadxConvert]''' - Convert 24 different lidar and radar formats to CfRadial NetCDF format
 * '''[http://wiki.lrose.net/index.php/RadxBufr RadxBufr]''' - Convert Bufr format to CfRadial NetCDF format
 
