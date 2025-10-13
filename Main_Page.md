@@ -171,7 +171,7 @@ In the current release, the following tools are available:
 
 #### Convert
 
-- **[RadxPrint](RadxPrint.md)** - Query
+- **[RadxPrint](https://github.com/NCAR/lrose-docs/wiki/RadxPrint.md)** - Query
   files to determine properties and support by the Radx engine
 - **[RadxConvert](RadxConvert.md)** -
   Convert 24 different lidar and radar formats to CfRadial NetCDF format
