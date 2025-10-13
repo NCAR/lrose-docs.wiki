@@ -1,4 +1,4 @@
-### **Full elle tutorial**
+### Full LROSE (Elle version) tutorial**
 
 This workflow will convert raw radar files to the CfRadial format and
 estimate the surface rain rate, emphasizing some parameters that need to
@@ -12,13 +12,9 @@ dumping the contents of .nc files during intermediate steps, and which
 can be downloaded using [Homebrew](https://brew.sh/).
 
 For more information, refer to the following pages on how LROSE
-[calculates KDP](http://wiki.lrose.net/index.php/KDP_estimation),
-estimates the [dominant PID
-category](http://wiki.lrose.net/index.php/RadxPid_fuzzylogic),
-calculates [rain
-rates](http://wiki.lrose.net/index.php/RadxRate_equations), and
-estimates the [surface precipitation
-rate](http://wiki.lrose.net/index.php/RadxQpe_expanded).
+[calculates KDP](KDP_estimation.md), estimates the [dominant PID
+category](RadxPid_fuzzylogic.md), calculates [rain rates](RadxRate_equations.md), and
+estimates the [surface precipitation rate](RadxQpe_expanded.md).
 
 #### **Download parameter files**
 
@@ -34,7 +30,7 @@ rate](http://wiki.lrose.net/index.php/RadxQpe_expanded).
 
 The user can create their own parameter files for each function as shown
 in this
-[example](http://wiki.lrose.net/index.php/RadxKdp#Ensure_file_is_up_to_date),
+[example](RadxKdp.md#ensure-file-is-up-to-date),
 but then directories in each parameter file will need to be set
 manually. The environment files included in the elle_full.tar.gz file
 will set the directory structure with modifications to only two lines of
@@ -68,8 +64,7 @@ workspace.
 
 4.  In /elle_full/env_vars, set the coefficients for the rain rate
     equations. More information regarding the equations available in
-    LROSE are described on [this
-    page](http://wiki.lrose.net/index.php/RadxRate_equations) and on
+    LROSE are described on [this page](RadxRate_equations.md) and on
     page 4 of this [AMS
     manuscript](https://ams.confex.com/ams/37RADAR/webprogram/Paper275705.html).
     The default Z-R relationship included in env_vars is from the [Mismo
@@ -89,16 +84,10 @@ workspace.
 <!-- -->
 
 2.  Download the [SRTM topography
-    data](https://lpdaac.usgs.gov/products/srtmgl3sv003/#tools) using
-    wget, curl, or manually downloading the files. A full example of how
-    to download the data using wget is shown in the [RadxBeamBlock
-    documentation](http://wiki.lrose.net/index.php/RadxBeamBlock#Digital_elevation_model_data).
-    *Note: the folder is approximately 22 GB.* If you know which region
-    of the globe you need, you can poke around the website to determine
-    which subfolder is necessary for your dataset. Unzip the contents
-    and make note of the resulting directory.
+    data](https://www.earthdata.nasa.gov/data/instruments/srtm/data-access-tools). More details on how to download the data using wget are shown in the [RadxBeamBlock
+    documentation](RadxBeamBlock.md#digital-elevation-model-data).
+    *Note: the folder is approximately 22 GB.* 
 
-`wget --user=$USERNAME --password=$PASSWORD `[`https://e4ftl01.cr.usgs.gov/MEASURES/SRTMGL1.003/2000.02.11/N${lat}E${lon}.SRTMGL1.hgt.zip`](https://e4ftl01.cr.usgs.gov/MEASURES/SRTMGL1.003/2000.02.11/N$%7Blat%7DE$%7Blon%7D.SRTMGL1.hgt.zip)
 
 ### **Running Radx Applications**
 
@@ -116,7 +105,7 @@ workspace.
     than one day, run a for loop or run each day one at a time replacing
     \$days with the date (YYYYMMDD).
 
-`/path/to/RadxConvert -params ./params/RadxConvert.* -f $RAW/$RADAR_NAME/$days/*.raw*`
+`RadxConvert -params ./params/RadxConvert.* -f $RAW/$RADAR_NAME/$days/*.raw*`
 
 #### **RadxBeamblock**
 
@@ -163,7 +152,7 @@ workspace.
 
 7.  Run RadxBeamBlock for the RCWF radar location
 
-`/path/to/RadxBeamBlock -params ./params/RadxBeamBlock.$RADAR_NAME.*`
+`RadxBeamBlock -params ./params/RadxBeamBlock.$RADAR_NAME.*`
 
 #### **Sounding**
 
@@ -200,8 +189,8 @@ will span from 118º to 123º E and 20º to 25º N.
 4.  Convert the GFS grib2 files to Mdv (Grib2toMdv) and then extract the
     sounding closest to the RCWF radar (Mdv2SoundingSpdb)
 
-`/path/to/Grib2toMdv -params ./params/Grib2toMdv.* -f ./gfs/*.grb2`
-`/path/to/Mdv2SoundingSpdb -params ./params/Mdv2SoundingSpdb.* -f ./gfs/mdv/$i/*.mdv`
+`Grib2toMdv -params ./params/Grib2toMdv.* -f ./gfs/*.grb2`
+`Mdv2SoundingSpdb -params ./params/Mdv2SoundingSpdb.* -f ./gfs/mdv/$i/*.mdv`
 
 Note: before moving on, check that your Spdb sounding files are
 populated with data by using the SpdbQuery command below. All parameters
@@ -212,15 +201,15 @@ except w wind and divergence should be populated.
 #### **RadxRate**
 
 1.  Ensure that you have the proper [pid_thresholds
-    file](http://wiki.lrose.net/index.php/RadxPid#PID_thresholds_file)
+    file](RadxPid.md#pid-thresholds-file)
     for your radar. Make any necessary modifications.
 
 <!-- -->
 
 2.  Make sure the filtering/processing parameters in
-    [RadxKdp](http://wiki.lrose.net/index.php/RadxKdp),
-    [RadxPid](http://wiki.lrose.net/index.php/RadxPid), and
-    [RadxRate](http://wiki.lrose.net/index.php/RadxRate) are appropriate
+    [RadxKdp](RadxKdp.md),
+    [RadxPid](RadxPid.md), and
+    [RadxRate](RadxRate.md) are appropriate
     for your needs.
 
 <!-- -->
@@ -239,7 +228,7 @@ except w wind and divergence should be populated.
     you have data from more than one day, run a for loop or run each day
     one at a time replacing \$days with the date (YYYYMMDD).
 
-`/path/to/RadxRate -params ./params/RadxRate.* -f ./convert/$RADAR_NAME/$days/*.nc`
+`RadxRate -params ./params/RadxRate.* -f ./convert/$RADAR_NAME/$days/*.nc`
 
 #### **RadxQpe**
 
@@ -258,7 +247,7 @@ except w wind and divergence should be populated.
     run each day one at a time replacing \$days with the date
     (YYYYMMDD).
 
-`/path/to/RadxQpe -params ./params/RadxQpe.* -f ./rate/$RADAR_NAME/$days/*.nc`
+`RadxQpe -params ./params/RadxQpe.* -f ./rate/$RADAR_NAME/$days/*.nc`
 
 #### **Finished!**
 
@@ -268,7 +257,7 @@ except w wind and divergence should be populated.
     data. A tutorial on how to add and view retrieve/calculated
     variables in HawkEye such as the RATE variables, PID, etc., can be
     found
-    [here](http://wiki.lrose.net/index.php/HawkEye#Adding_variables_to_HawkEye_parameter_file).
+    [here](HawkEye.md#adding-variables-to-hawkeye-parameter-file).
 
 ### **Run programs from a sample script**
 

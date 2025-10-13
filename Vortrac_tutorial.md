@@ -1,10 +1,10 @@
-### **VORTRAC tutorial**
+# VORTRAC tutorial
 
 This workflow will go through the steps to run VORTRAC, and provide
 gridded radar data, a center file (.csv) and the XML file. For more
 information on how to obtain the gridded radar files from the raw radar
 files, please refer to the **[grid
-tutorial](http://wiki.lrose.net/index.php/Elle_grid)**.
+tutorial](Elle_grid.md)**.
 
 #### **Set up the environment and XML file on the command line**
 
@@ -55,7 +55,7 @@ file** and **one center (.csv) file**.
 
 In the tutorial, you do not need to modify further parameters, but we
 recommend the users go through the details about the **[XML
-configuration](http://wiki.lrose.net/index.php/VORTRAC#Configuration)**.
+configuration](VORTRAC.md#configuration)**.
 
 #### **Execute VORTRAC**
 

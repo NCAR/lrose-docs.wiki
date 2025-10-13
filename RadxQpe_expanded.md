@@ -17,9 +17,9 @@ values in the middle of the east-west line of intense reflectivity
 values. The region of weak reflectivity corresponds to beam blockage by
 Taiwan's Central Mountain Range (fractional value; right image).
 
-<img src="../lrose-docs/images/wiki_files/Rate_dbz_0pt5_annotated.png"
+<img src="../../blob/master/images/wiki_files/Rate_dbz_0pt5_annotated.png"
 title="Rate_dbz_0pt5_annotated.png" width="550"
-alt="Rate_dbz_0pt5_annotated.png" /><img src="../lrose-docs/images/wiki_files/beame_0pt5.png" title="beame_0pt5.png" width="550"
+alt="Rate_dbz_0pt5_annotated.png" /><img src="../../blob/master/images/wiki_files/beame_0pt5.png" title="beame_0pt5.png" width="550"
 alt="beame_0pt5.png" />
 
 However, radars often scan three-dimensional volumes and at a higher
@@ -27,9 +27,9 @@ elevation angle of 1.5º, the band of intense reflectivity values in the
 oval is no longer discontinuous (left image) and the beam blockage is
 far weaker (right image).
 
-<img src="../lrose-docs/images/wiki_files/Rate_dbz_1pt5_annotated.png"
+<img src="../../blob/master/images/wiki_files/Rate_dbz_1pt5_annotated.png"
 title="Rate_dbz_1pt5_annotated.png" width="550"
-alt="Rate_dbz_1pt5_annotated.png" /><img src="../lrose-docs/images/wiki_files/beame_1pt5.png" title="beame_1pt5.png" width="550"
+alt="Rate_dbz_1pt5_annotated.png" /><img src="../../blob/master/images/wiki_files/beame_1pt5.png" title="beame_1pt5.png" width="550"
 alt="beame_1pt5.png" />
 
 RadxQpe takes advantage of the three-dimensional radar volume to look at
@@ -43,9 +43,9 @@ RadxRate file (left image) is discontinuous, RadxQpe's estimate of
 surface precipitation (right image) includes the precipitation rates
 occurring above the Taiwanese mountain range.
 
-<img src="../lrose-docs/images/wiki_files/Rate_rhybrid_annotated2.png"
+<img src="../../blob/master/images/wiki_files/Rate_rhybrid_annotated2.png"
 title="Rate_rhybrid_annotated2.png" width="550"
-alt="Rate_rhybrid_annotated2.png" /><img src="../lrose-docs/images/wiki_files/Qpe_rhybrid_annotated2.png" title="Qpe_rhybrid_annotated2.png"
+alt="Rate_rhybrid_annotated2.png" /><img src="../../blob/master/images/wiki_files/Qpe_rhybrid_annotated2.png" title="Qpe_rhybrid_annotated2.png"
 width="550" alt="Qpe_rhybrid_annotated2.png" />
 
 ### **Signal Quality**
@@ -69,8 +69,8 @@ than 1 mm/hr) covers a large area, whereas the RadxQpe image shows far
 less coverage of the lightest precipitation rates (the minimum valid
 rate was 0.5 mm/hr for this example).
 
-<img src="../lrose-docs/images/wiki_files/Rate_rhybrid2.png" title="Rate_rhybrid2.png" width="550"
-alt="Rate_rhybrid2.png" /><img src="../lrose-docs/images/wiki_files/Qpe_rhybrid2.png" title="Qpe_rhybrid2.png" width="550"
+<img src="../../blob/master/images/wiki_files/Rate_rhybrid2.png" title="Rate_rhybrid2.png" width="550"
+alt="Rate_rhybrid2.png" /><img src="../../blob/master/images/wiki_files/Qpe_rhybrid2.png" title="Qpe_rhybrid2.png" width="550"
 alt="Qpe_rhybrid2.png" />
 
 ### **Radar Beam Height**
@@ -88,8 +88,8 @@ image; 0.5º elevation angle) and RadxQpe (right image). In the example
 below, the maximum beam height was set to 4 km above mean sea level. All
 data beyond ~150 km has been removed due to this height requirement.
 
-<img src="../lrose-docs/images/wiki_files/Rate_rhybrid2.png" title="Rate_rhybrid2.png" width="550"
-alt="Rate_rhybrid2.png" /><img src="../lrose-docs/images/wiki_files/Qpe_rhybrid2.png" title="Qpe_rhybrid2.png" width="550"
+<img src="../../blob/master/images/wiki_files/Rate_rhybrid2.png" title="Rate_rhybrid2.png" width="550"
+alt="Rate_rhybrid2.png" /><img src="../../blob/master/images/wiki_files/Qpe_rhybrid2.png" title="Qpe_rhybrid2.png" width="550"
 alt="Qpe_rhybrid2.png" />
 
 ### **Flowchart**
@@ -98,7 +98,7 @@ A flowchart that describes the order of RadxQpe decisions from [Dixon et
 al. (2015)](#references) is shown below.
 
 <figure>
-<img src="../lrose-docs/images/wiki_files/Qpe_flowchart.png" title="Qpe_flowchart.png" width="350" />
+<img src="../../blob/master/images/wiki_files/Qpe_flowchart.png" title="Qpe_flowchart.png" width="350" />
 <figcaption>Qpe_flowchart.png</figcaption>
 </figure>
 

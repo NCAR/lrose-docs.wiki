@@ -74,12 +74,12 @@ threshold was 45 dBZ, the convective radius is 5 km, the minimum texture
 is 15 dBZ, and the texture radius is 7 km. Red regions indicate
 convective precipitation.
 
-<img src="../lrose-docs/images/wiki_files/Grid_tutorial_ref_leg.png" title="Grid_tutorial_ref_leg.png"
-width="275" alt="Grid_tutorial_ref_leg.png" /><img src="../lrose-docs/images/wiki_files/Grid_tutorial_ref_field.png"
+<img src="../../blob/master/images/wiki_files/Grid_tutorial_ref_leg.png" title="Grid_tutorial_ref_leg.png"
+width="275" alt="Grid_tutorial_ref_leg.png" /><img src="../../blob/master/images/wiki_files/Grid_tutorial_ref_field.png"
 title="Grid_tutorial_ref_field.png" width="275"
 alt="Grid_tutorial_ref_field.png" />
-<img src="../lrose-docs/images/wiki_files/Grid_tutorial_cs_leg.png" title="Grid_tutorial_cs_leg.png"
-width="275" alt="Grid_tutorial_cs_leg.png" /><img src="../lrose-docs/images/wiki_files/Grid_tutorial_cs_field.png" title="Grid_tutorial_cs_field.png"
+<img src="../../blob/master/images/wiki_files/Grid_tutorial_cs_leg.png" title="Grid_tutorial_cs_leg.png"
+width="275" alt="Grid_tutorial_cs_leg.png" /><img src="../../blob/master/images/wiki_files/Grid_tutorial_cs_field.png" title="Grid_tutorial_cs_field.png"
 width="275" alt="Grid_tutorial_cs_field.png" />
 
 ### **References**

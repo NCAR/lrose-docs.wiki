@@ -116,7 +116,7 @@ Example: Add PID and RATE_ZH variables from QPE file.
 Rerun HawkEdit
 
 `HawkEye -params ./HawkEye.qpe.params -f cfrad.20170602_001311.000_to_20170602_001311.000_RCWF_SUR.nc`
-<img src="../lrose-docs/images/wiki_files/HawkEdit_Add_Variables.png" title="HawkEdit_Add_Variables.png"
+<img src="../../blob/master/images/wiki_files/HawkEdit_Add_Variables.png" title="HawkEdit_Add_Variables.png"
 width="700" alt="HawkEdit_Add_Variables.png" />
 
 #### **Colors**

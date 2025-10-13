@@ -1,4 +1,4 @@
-### **Elle grid tutorial**
+# LROSE (Elle version) Gridding tutorial
 
 This workflow will convert several raw radar files to the CfRadial
 format, interpolate the data to a cartesian grid, and apply a convective
@@ -51,12 +51,12 @@ parameter files needed to run RadxConvert and Radx2Grid.
 After running these two programs, you should end up with NetCDF files
 that show the following output.
 
-<img src="Grid_tutorial_ref_leg.png" title="Grid_tutorial_ref_leg.png"
-width="275" alt="Grid_tutorial_ref_leg.png" /><img src="Grid_tutorial_ref_field.png"
+<img src="../../blob/master/images/Grid_tutorial_ref_leg.png" title="Grid_tutorial_ref_leg.png"
+width="275" alt="Grid_tutorial_ref_leg.png" /><img src="../../blob/master/images/Grid_tutorial_ref_field.png"
 title="Grid_tutorial_ref_field.png" width="275"
 alt="Grid_tutorial_ref_field.png" />
-<img src="Grid_tutorial_cs_leg.png" title="Grid_tutorial_cs_leg.png"
-width="275" alt="Grid_tutorial_cs_leg.png" /><img src="Grid_tutorial_cs_field.png" title="Grid_tutorial_cs_field.png"
+<img src="../../blob/master/images/Grid_tutorial_cs_leg.png" title="Grid_tutorial_cs_leg.png"
+width="275" alt="Grid_tutorial_cs_leg.png" /><img src="../../blob/master/images/Grid_tutorial_cs_field.png" title="Grid_tutorial_cs_field.png"
 width="275" alt="Grid_tutorial_cs_field.png" />
 
 ### **Modify the gridding procedure in RadxGrid.new**
@@ -107,7 +107,7 @@ width="275" alt="Grid_tutorial_cs_field.png" />
     appropriate for the precipitation type.
 
 <figure>
-<img src="Radx2Grid_censor.png" title="Radx2Grid_censor.png"
+<img src="../../blob/master/images/Radx2Grid_censor.png" title="Radx2Grid_censor.png"
 width="550" />
 <figcaption>Radx2Grid_censor.png</figcaption>
 </figure>

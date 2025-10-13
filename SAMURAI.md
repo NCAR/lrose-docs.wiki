@@ -234,7 +234,7 @@ An example of a background file is shown below. Note how the data are
 sorted by altitude in column \#4.
 
 <figure>
-<img src="../lrose-docs/images/wiki_files/Samurai_background_file_ex.png"
+<img src="../../blob/master/images/wiki_files/Samurai_background_file_ex.png"
 title="Samurai_background_file_ex.png" width="600" />
 <figcaption>Samurai_background_file_ex.png</figcaption>
 </figure>

@@ -1,3 +1,5 @@
+# Storing Soundings in the SPDB format
+
 ### **Overview**
 
 Thermodynamic soundings are important in RadxPid (and by extension,
@@ -21,8 +23,7 @@ page describes the conversion process.
 ### **Model Output**
 
 For more information on how to retrieve soundings from model output,
-please refer to the advanced [elle
-tutorial](http://wiki.lrose.net/index.php/Elle_basic_plus). In
+please refer to the advanced [elle tutorial](Elle_basic_plus.md). In
 particular, refer to step \#5 for downloading GFS output and step \#10
 for converting Grib2 files to MDV files (another gridded file format)
 and then SPDB files at each radar location. Note that the radar
@@ -79,7 +80,7 @@ convert all soundings for Denver from January 2021 to the SPDB format.
     from January 2021.
 
 <figure>
-<img src="Nwssoundingingest_results.png"
+<img src="../../blob/master/images/Nwssoundingingest_results.png"
 title="Nwssoundingingest_results.png" width="600" />
 <figcaption>Nwssoundingingest_results.png</figcaption>
 </figure>
@@ -90,7 +91,7 @@ title="Nwssoundingingest_results.png" width="600" />
 `SpdbQuery -url /path/to/data/spdb -mode interval -start "2021 01 01 00 00 00" -end "2021 02 01 00 00 00"`
 
 <figure>
-<img src="Spdbquery_results.png" title="Spdbquery_results.png"
+<img src="../../blob/master/images/Spdbquery_results.png" title="Spdbquery_results.png"
 width="200" />
 <figcaption>Spdbquery_results.png</figcaption>
 </figure>

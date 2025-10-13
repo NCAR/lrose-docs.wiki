@@ -34,7 +34,7 @@ coefficients have been estimated for dry snow
 environment near Taiwan.
 
 <figure>
-<img src="../lrose-docs/images/wiki_files/Rate_rzh.png" title="Rate_rzh.png" width="600" />
+<img src="../../blob/master/images/wiki_files/Rate_rzh.png" title="Rate_rzh.png" width="600" />
 <figcaption>Rate_rzh.png</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ An example of the estimated precipitation using coefficients from
 is shown below ($`R(Z,Z_{DR}) = 0.0067Z^{0.927}Z_{DR}^{-3.43}`$).
 
 <figure>
-<img src="../lrose-docs/images/wiki_files/Rate_rzhzdr.png" title="Rate_rzhzdr.png" width="600" />
+<img src="../../blob/master/images/wiki_files/Rate_rzhzdr.png" title="Rate_rzhzdr.png" width="600" />
 <figcaption>Rate_rzhzdr.png</figcaption>
 </figure>
 
@@ -82,7 +82,7 @@ An example of the estimated precipitation using coefficients from
 R(KDP) output has more missing data than other algorithms.
 
 <figure>
-<img src="../lrose-docs/images/wiki_files/Rate_rkdp.png" title="Rate_rkdp.png" width="600" />
+<img src="../../blob/master/images/wiki_files/Rate_rkdp.png" title="Rate_rkdp.png" width="600" />
 <figcaption>Rate_rkdp.png</figcaption>
 </figure>
 
@@ -106,7 +106,7 @@ Note that R(KDP, ZDR) output has more missing data than other
 algorithms.
 
 <figure>
-<img src="../lrose-docs/images/wiki_files/Rate_rkdpzdr.png" title="Rate_rkdpzdr.png" width="600" />
+<img src="../../blob/master/images/wiki_files/Rate_rkdpzdr.png" title="Rate_rkdpzdr.png" width="600" />
 <figcaption>Rate_rkdpzdr.png</figcaption>
 </figure>
 
@@ -130,8 +130,8 @@ the logical decision tree below ([Dixon et al.
 and an example of output using the NCAR Hybrid method is also shown
 (right image).
 
-<img src="../lrose-docs/images/wiki_files/Ncar_hybrid.png" title="Ncar_hybrid.png" width="400"
-alt="Ncar_hybrid.png" /><img src="../lrose-docs/images/wiki_files/Rate_rhybrid_2.png" title="Rate_rhybrid_2.png" width="600"
+<img src="../../blob/master/images/wiki_files/Ncar_hybrid.png" title="Ncar_hybrid.png" width="400"
+alt="Ncar_hybrid.png" /><img src="../../blob/master/images/wiki_files/Rate_rhybrid_2.png" title="Rate_rhybrid_2.png" width="600"
 alt="Rate_rhybrid_2.png" />
 
 ###### **NCAR Weighted-PID**
@@ -144,8 +144,8 @@ method is described in the logical decision tree below ([Dixon et al.
 and an example of the NCAR Weighted-PID method is also shown (right
 image).
 
-<img src="../lrose-docs/images/wiki_files/Pid_weighted.png" title="Pid_weighted.png" width="400"
-alt="Pid_weighted.png" /><img src="../lrose-docs/images/wiki_files/Rate_rpid.png" title="Rate_rpid.png" width="600"
+<img src="../../blob/master/images/wiki_files/Pid_weighted.png" title="Pid_weighted.png" width="400"
+alt="Pid_weighted.png" /><img src="../../blob/master/images/wiki_files/Rate_rpid.png" title="Rate_rpid.png" width="600"
 alt="Rate_rpid.png" />
 
 ###### **CSU HIDRO**
@@ -156,8 +156,8 @@ The method is described in the logical decision tree below ([Cifelli et
 al. 2011](#references))
 and an example of the CSU HIDRO method is also shown (right image).
 
-<img src="../lrose-docs/images/wiki_files/Hidro_hybrid.jpg" title="Hidro_hybrid.jpg" width="550"
-alt="Hidro_hybrid.jpg" /><img src="../lrose-docs/images/wiki_files/Rate_rhidro.png" title="Rate_rhidro.png" width="600"
+<img src="../../blob/master/images/wiki_files/Hidro_hybrid.jpg" title="Hidro_hybrid.jpg" width="550"
+alt="Hidro_hybrid.jpg" /><img src="../../blob/master/images/wiki_files/Rate_rhidro.png" title="Rate_rhidro.png" width="600"
 alt="Rate_rhidro.png" />
 
 ###### **Bringi**
@@ -167,8 +167,8 @@ aforementioned precipitation rate equations to different PID categories.
 The method is described in the logical decision tree below ([Bringi et
 al. 2009](#references)) and an example of the Bringi method is also shown (right image). We note that the equations mentioned in the linked citation were optimized for a C-band radar.
 
-<img src="../lrose-docs/images/wiki_files/Bringi_hybrid.gif" title="Bringi_hybrid.gif" width="500"
-alt="Bringi_hybrid.gif" /><img src="../lrose-docs/images/wiki_files/Rate_rbringi.png" title="Rate_rbringi.png" width="600"
+<img src="../../blob/master/images/wiki_files/Bringi_hybrid.gif" title="Bringi_hybrid.gif" width="500"
+alt="Bringi_hybrid.gif" /><img src="../../blob/master/images/wiki_files/Rate_rbringi.png" title="Rate_rbringi.png" width="600"
 alt="Rate_rbringi.png" />
 
 ##### **References**

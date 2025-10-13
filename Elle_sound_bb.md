@@ -1,4 +1,4 @@
-## Basic elle tutorial
+# Basic LROSE (Elle version) tutorial
 
 This workflow will convert a single raw radar file to the CfRadial
 format and estimate the surface rain rate. Note, the current parameter
@@ -23,7 +23,7 @@ raw radar file, and a sample script that will run all the programs in
 one go.
 
 <figure>
-<img src="Elle_basic_ls.png" title="Elle_basic_ls.png" width="600" />
+<img src="../../blob/master/images/Elle_basic_ls.png" title="Elle_basic_ls.png" width="600" />
 <figcaption>Elle_basic_ls.png</figcaption>
 </figure>
 
@@ -47,16 +47,16 @@ one go.
 
 5.  Convert the raw file to a CfRadial file
 
-`/path/to/RadxConvert -params ./params/RadxConvert.* -f $RAW/$RADAR_NAME/$days/*.raw*`
+`RadxConvert -params ./params/RadxConvert.* -f $RAW/$RADAR_NAME/$days/*.raw*`
 
 6.  Run RadxRate to calculate Kdp, the PID, and various rain rates
 
-`/path/to/RadxRate -params ./params/RadxRate.* -f ./convert/$RADAR_NAME/$days/*.nc`
+`RadxRate -params ./params/RadxRate.* -f ./convert/$RADAR_NAME/$days/*.nc`
 
 7.  Run RadxQpe to estimate the near-surface rainfall using the hybrid
     method
 
-`/path/to/RadxQpe -params ./params/RadxQpe.* -f ./rate/$RADAR_NAME/$days/*.nc`
+`RadxQpe -params ./params/RadxQpe.* -f ./rate/$RADAR_NAME/$days/*.nc`
 
 8.  In the elle_basic directory, you should now see 3 new directories:
     convert, rate, and qpe. You can look through the the files in those
@@ -94,7 +94,7 @@ during each step. Example of the reflectivity field displayed in HawkEye
 created by RadxConvert.
 
 <figure>
-<img src="Radxconvert_dbz.png" title="Radxconvert_dbz.png"
+<img src="../../blob/master/images/Radxconvert_dbz.png" title="Radxconvert_dbz.png"
 width="1000" />
 <figcaption>Radxconvert_dbz.png</figcaption>
 </figure>
@@ -102,7 +102,7 @@ width="1000" />
 Example of the Kdp field displayed in HawkEye created by RadxRate.
 
 <figure>
-<img src="Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
+<img src="../../blob/master/images/Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
 <figcaption>Radxrate_kdp.png</figcaption>
 </figure>
 
@@ -110,7 +110,7 @@ Example of the hybrid rain rate field displayed in HawkEye created by
 RadxRate.
 
 <figure>
-<img src="Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
+<img src="../../blob/master/images/Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
 width="1000" />
 <figcaption>Radxrate_hybrid_low.png</figcaption>
 </figure>
@@ -119,6 +119,6 @@ Example of the estimated surface rain rate field displayed in HawkEye
 created by RadxQpe.
 
 <figure>
-<img src="Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
+<img src="../../blob/master/images/Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
 <figcaption>Radxqpe_hybrid.png</figcaption>
 </figure>

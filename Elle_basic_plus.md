@@ -1,4 +1,4 @@
-### **Basic+ elle tutorial**
+# Basic+ LROSE (Elle version) tutorial
 
 Like the basic elle tutorial, this workflow will convert a single raw
 radar file to the CfRadial format and estimate the surface rain rate,
@@ -8,13 +8,10 @@ are currently optimized to work on Unix systems. This workflow is one
 way to test that the applications have been installed properly.
 
 For more information, refer to the following pages on how LROSE
-[calculates KDP](http://wiki.lrose.net/index.php/KDP_estimation),
-estimates the [dominant PID
-category](http://wiki.lrose.net/index.php/RadxPid_fuzzylogic),
-calculates [rain
-rates](http://wiki.lrose.net/index.php/RadxRate_equations), and
-estimates the [surface precipitation
-rate](http://wiki.lrose.net/index.php/RadxQpe_expanded).
+[calculates KDP](KDP_estimation.md), estimates the [dominant PID
+category](RadxPid_fuzzylogic.md), calculates [rain
+rates](RadxRate_equations.md), and estimates the [surface precipitation
+rate](RadxQpe_expanded.md).
 
 ### **Run each program one by one on the command line**
 
@@ -33,7 +30,7 @@ environment variables, the raw radar files, and a sample script that
 will run all the programs in one go.
 
 <figure>
-<img src="Elle_sound_bb_dirs.png" title="Elle_sound_bb_dirs.png"
+<img src="../../blob/master/images/Elle_sound_bb_dirs.png" title="Elle_sound_bb_dirs.png"
 width="600" />
 <figcaption>Elle_sound_bb_dirs.png</figcaption>
 </figure>
@@ -68,11 +65,10 @@ width="600" />
 
 <!-- -->
 
-6.  Download the topography data using the following command for this
-    particular case. FYI: the folder is approximately 6 GB. Unzip the
-    contents and make note of the resulting directory.
-
-`wget -r `[`https://dds.cr.usgs.gov/srtm/version2_1/SRTM3/Eurasia/`](https://dds.cr.usgs.gov/srtm/version2_1/SRTM3/Eurasia/)
+6.  Download the [SRTM topography
+    data](https://www.earthdata.nasa.gov/data/instruments/srtm/data-access-tools). More details on how to download the data using wget are shown in the [RadxBeamBlock
+    documentation](RadxBeamBlock.md#digital-elevation-model-data).
+    *Note: the folder is approximately 22 GB.* 
 
 7.  In the params folder, modify line 53 of RadxBeamBlock.RCWF.new to
     indicate the directory of the unzipped topographic data.
@@ -81,26 +77,26 @@ width="600" />
 
 8.  Convert the raw file to a CfRadial file
 
-`/path/to/RadxConvert -params ./params/RadxConvert.* -f $RAW/$RADAR_NAME/$days/*.raw*`
+`RadxConvert -params ./params/RadxConvert.* -f $RAW/$RADAR_NAME/$days/*.raw*`
 
 9.  Run RadxBeamBlock for the RCWF radar location
 
-`/path/to/RadxBeamBlock -params ./params/RadxBeamBlock.$RADAR_NAME.*`
+`RadxBeamBlock -params ./params/RadxBeamBlock.$RADAR_NAME.*`
 
 10. Convert the GFS Grib2 files to Mdv (Grib2toMdv) and then extract the
     sounding closest to the RCWF radar (Mdv2SoundingSpdb)
 
-`/path/to/Grib2toMdv -params ./params/Grib2toMdv.* -f ./gfs/*.grb2`
-`/path/to/Mdv2SoundingSpdb -params ./params/Mdv2SoundingSpdb.* -f ./gfs/mdv/$i/*.mdv`
+`Grib2toMdv -params ./params/Grib2toMdv.* -f ./gfs/*.grb2`
+`Mdv2SoundingSpdb -params ./params/Mdv2SoundingSpdb.* -f ./gfs/mdv/*/*.mdv`
 
 11. Run RadxRate to calculate Kdp, the PID, and various rain rates
 
-`/path/to/RadxRate -params ./params/RadxRate.* -f ./convert/$RADAR_NAME/$days/*.nc`
+`RadxRate -params ./params/RadxRate.* -f ./convert/$RADAR_NAME/$days/*.nc`
 
 12. Run RadxQpe to estimate the near-surface rainfall using the hybrid
     method
 
-`/path/to/RadxQpe -params ./params/RadxQpe.* -f ./rate/$RADAR_NAME/$days/*.nc`
+`RadxQpe -params ./params/RadxQpe.* -f ./rate/$RADAR_NAME/$days/*.nc`
 
 13. In the elle_sound_bb directory, you should now see 3 new
     directories: convert, rate, and qpe. You can look through the the
@@ -141,7 +137,7 @@ tutorial, output from RadxQpe will look for the lowest elevation angle
 with \< 0.25 blockage.
 
 <figure>
-<img src="Radxbeamblock_beame.png" title="Radxbeamblock_beame.png"
+<img src="../../blob/master/images/Radxbeamblock_beame.png" title="Radxbeamblock_beame.png"
 width="1000" />
 <figcaption>Radxbeamblock_beame.png</figcaption>
 </figure>
@@ -150,7 +146,7 @@ Example of the reflectivity field displayed in HawkEye created by
 RadxConvert.
 
 <figure>
-<img src="Radxconvert_dbz.png" title="Radxconvert_dbz.png"
+<img src="../../blob/master/images/Radxconvert_dbz.png" title="Radxconvert_dbz.png"
 width="1000" />
 <figcaption>Radxconvert_dbz.png</figcaption>
 </figure>
@@ -158,7 +154,7 @@ width="1000" />
 Example of the Kdp field displayed in HawkEye created by RadxRate.
 
 <figure>
-<img src="Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
+<img src="../../blob/master/images/Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
 <figcaption>Radxrate_kdp.png</figcaption>
 </figure>
 
@@ -166,7 +162,7 @@ Example of the hybrid rain rate field displayed in HawkEye created by
 RadxRate.
 
 <figure>
-<img src="Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
+<img src="../../blob/master/images/Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
 width="1000" />
 <figcaption>Radxrate_hybrid_low.png</figcaption>
 </figure>
@@ -175,6 +171,6 @@ Example of the estimated surface rain rate field displayed in HawkEye
 created by RadxQpe.
 
 <figure>
-<img src="Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
+<img src="../../blob/master/images/Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
 <figcaption>Radxqpe_hybrid.png</figcaption>
 </figure>

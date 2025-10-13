@@ -29,7 +29,7 @@ in estimating the precipitation rate can be found
 [here](Estimated_Attenuation.md).
 
 Information on how to convert soundings into the Spdb format can be
-../lrose-docs/images/wiki_files/
+found [here](Storing_soundings_in_SPDB.md).
 
 ### **Prerequesites**
 
@@ -56,10 +56,10 @@ Set this to a file suitable for the radar transmit mode and wavelength:
 
 | Wavelength | Transmit mode | thresholds_file_example |
 |----|----|----|
-| S-band | Simultaneous | **[pid_thresholds.sband.shv](../lrose-docs/images/wiki_files/Pid_thresholds.sband.shv.txt)** |
-| S-band | Alternating | **[pid_thresholds.sband.alt](../lrose-docs/images/wiki_files/Pid_thresholds.sband.alt.txt)** |
-| C-band | Simultaneous | **[pid_thresholds.cband.shv](../lrose-docs/images/wiki_files/Pid_thresholds.cband.shv.txt)** |
-| X-band | Simultaneous | **[pid_thresholds.xband.shv](../lrose-docs/images/wiki_files/Pid_thresholds.xband.shv.txt)** |
+| S-band | Simultaneous | **[pid_thresholds.sband.shv](../../blob/master/images/wiki_files/Pid_thresholds.sband.shv.txt)** |
+| S-band | Alternating | **[pid_thresholds.sband.alt](../../blob/master/images/wiki_files/Pid_thresholds.sband.alt.txt)** |
+| C-band | Simultaneous | **[pid_thresholds.cband.shv](../../blob/master/images/wiki_files/Pid_thresholds.cband.shv.txt)** |
+| X-band | Simultaneous | **[pid_thresholds.xband.shv](../../blob/master/images/wiki_files/Pid_thresholds.xband.shv.txt)** |
 
 ### **Sounding data**
 
@@ -67,7 +67,7 @@ If sounding data varies in time, sounding data in a non-gridded data
 format (SPDB) will need to be ingested. SPDB data can come from either
 observations or numerical simulations (e.g., RAP or HRRR). For
 additional information regarding this data format, please see the
-documentation [here](Spdb_description.md).
+documentation [here](Storing_soundings_in_SPDB.md).
 
 ### **Precipitation rate coefficients and thresholds**
 
