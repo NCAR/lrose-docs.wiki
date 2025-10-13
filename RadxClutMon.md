@@ -5,7 +5,7 @@ RadxClutMon performs clutter analysis.
 ### **Overview**
 
 RadxClutMon uses clutter map files created using
-[RadxClutter](RadxClutter.md)
+[RadxClutter](RadxClutter)
 and Radx-supported radar data to look for changes in the clutter field.
 
 ### **Prerequesites**

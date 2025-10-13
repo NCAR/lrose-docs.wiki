@@ -23,15 +23,15 @@ Testbed program from 2005 – 2007.
 The following items are required:
 
 - Cartesian gridded radar volume in NetCDF format (if not, go to
-  **[RadxConvert](RadxConvert.md)** and
-  **[Radx2Grid](Radx2Grid.md)** to learn
+  **[RadxConvert](RadxConvert)** and
+  **[Radx2Grid](Radx2Grid)** to learn
   how to get gridded radar volume!)
 - One XML file to run VORTRAC (the configuration details of the XML file
   can be found
   **[here](#configuration)**
 - Create several folders in the same directory as the XML file. The
   details can be found
-  **[here](#running_VORTRAC)**
+  **[here](#running-vortrac)**
 
 *For the details on the GBVTD and GVTD algorithms, please refer to the
 [references](#references).*
@@ -113,9 +113,9 @@ limitations under the License.
 
 *If you select to use NetCDF pregridded data, make sure to convert the
 raw file format to CfRadial using
-**[RadxConvert](RadxConvert.md)** then grid
+**[RadxConvert](RadxConvert)** then grid
 the data on Cartesian coordinate using
-**[Radx2Grid](Radx2Grid.md)**.*
+**[Radx2Grid](Radx2Grid)**.*
 
 3.  Edit the xml file and configure the information.
     \*:Descriptions of the xml file can be found below:

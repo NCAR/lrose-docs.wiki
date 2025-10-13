@@ -30,7 +30,7 @@ coefficients detailed in Table 7.1 (page 494) of [Bringi and
 Chandrasekar (2001)](#references) based on the radar wavelength.
 
 The default coefficients can be overwritten in the $`K_{DP}`$-specific
-[parameter file](RadxKdp.md), by setting *KDP_specify_coefficients_for_attenuation_correction = TRUE*.
+[parameter file](RadxKdp), by setting *KDP_specify_coefficients_for_attenuation_correction = TRUE*.
 The coefficients can then be specified in *KDP_dbz_attenuation_coefficient*, *KDP_dbz_attenuation_exponent*, *KDP_zdr_attenuation_coefficient*, and *KDP_zdr_attenuation_exponent*.
 
 The specific usage of attenuation-corrected $`Z_H`$ and $`Z_{DR}`$
@@ -41,24 +41,24 @@ depends on the LROSE application.
 If you are running RadxKdp, the attenuation-corrected fields can be
 saved to the output files by adding them to *output_fields* in the
 'Specifying Output Fields' section in the main $`K_{DP}`$ [parameter
-file](RadxKdp.md).
+file](RadxKdp).
 
 The coefficients will be specified according to
 *KDP_specify_coefficients_for_attenuation_correction* as described above
 in the $`K_{DP}`$-specific [RadxKdp parameter
-file](RadxKdp.md).
+file](RadxKdp).
 
 ###### **RadxPid**
 
 If you are running RadxPid, which estimates $`K_{DP}`$ first, the
 attenuation-corrected fields can be used to determine the PID by setting
 *PID_use_attenuation_corrected_fields = TRUE* in the main PID [parameter
-file](RadxPid.md).
+file](RadxPid).
 
 The coefficients will be specified according to
 *KDP_specify_coefficients_for_attenuation_correction* as described above
 in the $`K_{DP}`$-specific [RadxPid parameter
-file](RadxPid.md).
+file](RadxPid).
 
 ###### **RadxRate**
 
@@ -67,11 +67,11 @@ determines the PID first, the attenuation-corrected fields can be used
 to determine the PID by setting *PID_use_attenuation_corrected_fields =
 TRUE* and in the QPE equations by setting
 *RATE_use_attenuation_corrected_fields = TRUE* in the main Rate
-[parameter file](RadxRate.md).
+[parameter file](RadxRate).
 
 The coefficients will be specified according to
 *KDP_specify_coefficients_for_attenuation_correction* as described above
-in the $`K_{DP}`$-specific [RadxRate parameter file](RadxRate.md).
+in the $`K_{DP}`$-specific [RadxRate parameter file](RadxRate).
 
 ##### **References**
 

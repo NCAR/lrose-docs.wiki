@@ -160,10 +160,10 @@ data in HawkEye, regridding the data from a polar to Cartesian grid, and
 saving a parameter file.
 
 - **[LROSE Quickstart
-  Tutorial](Lrose_quickstart.md)**
+  Tutorial](Lrose_quickstart)**
 
 Our old tutorials can be found
-[here](Old_lrose_tutorials.md).
+[here](Old_lrose_tutorials).
 
 ### **Toolsets**
 
@@ -171,116 +171,116 @@ In the current release, the following tools are available:
 
 #### Convert
 
-- **[RadxPrint](https://github.com/NCAR/lrose-docs/wiki/RadxPrint.md)** - Query
+- **[RadxPrint](RadxPrint)** - Query
   files to determine properties and support by the Radx engine
-- **[RadxConvert](RadxConvert.md)** -
+- **[RadxConvert](RadxConvert)** -
   Convert 24 different lidar and radar formats to CfRadial NetCDF format
-- **[RadxBufr](RadxBufr.md)** - Convert
+- **[RadxBufr](RadxBufr)** - Convert
   Bufr format to CfRadial NetCDF format
 
 #### Display
 
-- **[HawkEye](HawkEye.md)** - Real-time and
+- **[HawkEye](HawkEye)** - Real-time and
   archive display suitable for both scanning and vertically pointing
   radars.
 
 #### Quality Control
 
-- **[RadxDiffFields](RadxDiffFields.md)** -
+- **[RadxDiffFields](RadxDiffFields)** -
   Compare two fields in different CfRadial files
-- **[RadxDiffVol](RadxDiffVol.md)** -
+- **[RadxDiffVol](RadxDiffVol)** -
   Compare two volumes in different CfRadial files
-- **[RadxMergeFields](RadxMergeFields.md)** -
+- **[RadxMergeFields](RadxMergeFields)** -
   Merge fields from different CfRadial files
-- **[RadxFilter](RadxFilter.md)** - Perform
+- **[RadxFilter](RadxFilter)** - Perform
   simple filtering operations
-- **[RadxClutter](RadxClutter.md)** -
+- **[RadxClutter](RadxClutter)** -
   Create a mask for persistent ground clutter
-- **[RadxDealias](RadxDealias.md)** -
+- **[RadxDealias](RadxDealias)** -
   Dealias single-Doppler data
-- **[RadxQc](RadxQc.md)** - General quality
+- **[RadxQc](RadxQc)** - General quality
   control
-- **[IntfRemove](IntfRemove.md)** -
+- **[IntfRemove](IntfRemove)** -
   Identify and remove interference in Titan data
-- **[RadxModelQc](RadxModelQc.md)** -
+- **[RadxModelQc](RadxModelQc)** -
   Filter Radx data
-- **[RadxClutMon](RadxClutMon.md)** -
+- **[RadxClutMon](RadxClutMon)** -
   Clutter analysis
-- **[TsCalAuto](TsCalAuto.md)** - Radar
+- **[TsCalAuto](TsCalAuto)** - Radar
   calibration analysis
-- **[RadarCal](RadarCal.md)** - Analyze
+- **[RadarCal](RadarCal)** - Analyze
   calibration data
-- **[RadxSunMon](RadxSunMon.md)** - Search
+- **[RadxSunMon](RadxSunMon)** - Search
   for sun spikes and perform solar analysis
-- **[SunCal](SunCal.md)** - Analyze time
+- **[SunCal](SunCal)** - Analyze time
   series data from sun scans
 
 </details>
 
 #### Grid
 
-- **[Radx2Grid](Radx2Grid.md)** - Gridding
+- **[Radx2Grid](Radx2Grid)** - Gridding
   and interpolation of ground-based radar data
 
 #### Echo
 
-- **[RadxKdp](RadxKdp.md)** - KDP and
+- **[RadxKdp](RadxKdp)** - KDP and
   Attenuation calculations
-- **[RadxPid](RadxPid.md)** - KDP,
+- **[RadxPid](RadxPid)** - KDP,
   Attenuation, and Particle Identification
-- **[RadxRate](RadxRate.md)** - KDP,
+- **[RadxRate](RadxRate)** - KDP,
   Attenuation, PID, and Rain Rate
-- **[RadxQpe](RadxQpe.md)** - Accumulated
+- **[RadxQpe](RadxQpe)** - Accumulated
   Quantitative Precipitation Estimation
-- **[RadxHca](RadxHca.md)** - NEXRAD
+- **[RadxHca](RadxHca)** - NEXRAD
   Hydrometeor Classification Algorithm
-- **[RateAccum](RateAccum.md)** -
-  Accumulated Precipitation (*recommended*.md)
-- **[PrecipAccum](PrecipAccum.md)** -
-  Accumulated Precipitation (*not recommended*.md)
-- **[RadxBeamBlock](RadxBeamBlock.md)** -
+- **[RateAccum](RateAccum)** -
+  Accumulated Precipitation (*recommended*)
+- **[PrecipAccum](PrecipAccum)** -
+  Accumulated Precipitation (*not recommended*)
+- **[RadxBeamBlock](RadxBeamBlock)** -
   Beam Blockage Estimation
-- **[ConvStrat](ConvStrat.md)** - Identify
+- **[ConvStrat](ConvStrat)** - Identify
   convective and stratiform regions in Cartesian radar volume
-- **[RadxMesoCyclone](RadxMesoCyclone.md)** -
+- **[RadxMesoCyclone](RadxMesoCyclone)** -
   Identify mesocyclones in radar data
-- **[QpeVerify](QpeVerify.md)** - Compare
+- **[QpeVerify](QpeVerify)** - Compare
   radar-derived and observed precipitation accumulation
-- **[RefractCompute](RefractCompute.md)** -
+- **[RefractCompute](RefractCompute)** -
   Compute refractivity
-- **[RefractCalib](RefractCalib.md)** -
+- **[RefractCalib](RefractCalib)** -
   Create calibration file used by RefractCompute
-- **[CalcMoisture](CalcMoisture.md)** -
+- **[CalcMoisture](CalcMoisture)** -
   Calculate moisture fields from refractivity
-- **[Titan](Titan.md)** - Thunderstorm
+- **[Titan](Titan)** - Thunderstorm
   Identification, Tracking, Analysis, and Nowcasting application
-- **[Tracks2Ascii](Tracks2Ascii.md)** -
+- **[Tracks2Ascii](Tracks2Ascii)** -
   Print out storm and track data in ASCII format
-- **[Tstorms2Xml](Tstorms2Xml.md)** -
+- **[Tstorms2Xml](Tstorms2Xml)** -
   Convert storms data to XML or Spdb
-- **[StormInitLocation](StormInitLocation.md)** -
+- **[StormInitLocation](StormInitLocation)** -
   Write out the initiation location of significant storms
-- **[ScaleSep](ScaleSep.md)** - Separate a
+- **[ScaleSep](ScaleSep)** - Separate a
   radar image into different spatial scales
-- **[Colide](Colide.md)** - Detect and
+- **[Colide](Colide)** - Detect and
   extrapolate boundaries
-- **[ctrec](ctrec.md)** - Track echo motion
-- **[Rview](Rview.md)** - Visualize Titan
-  data (spatially.md)
-- **[TimeHist](TimeHist.md)** - Visualize
-  Titan data (through time.md)
+- **[ctrec](ctrec)** - Track echo motion
+- **[Rview](Rview)** - Visualize Titan
+  data (spatially)
+- **[TimeHist](TimeHist)** - Visualize
+  Titan data (through time)
 
 #### Wind
 
-- **[RadxEvad](RadxEvad.md)** - Extended
+- **[RadxEvad](RadxEvad)** - Extended
   Velocity Azimuth Display single-Doppler retrieval
-- **[FRACTL](FRACTL.md)** - Fast Reorder
+- **[FRACTL](FRACTL)** - Fast Reorder
   and CEDRIC Technique in LROSE multi-Doppler retrieval
-- **[SAMURAI](SAMURAI.md)** - Variational
+- **[SAMURAI](SAMURAI)** - Variational
   multi-Doppler retrieval and analysis package
-- **[VORTRAC](VORTRAC.md)** - Vortex
+- **[VORTRAC](VORTRAC)** - Vortex
   Objective Radar Tracking and Circulation single-Doppler retrieval
-- **[OpticalFlow](OpticalFlow.md)** -
+- **[OpticalFlow](OpticalFlow)** -
   Estimate 2-D velocity of a radar field
 
 ## **Practical Radar Meteorology**
@@ -292,20 +292,20 @@ documentation, these practical guides will help apply LROSE tools for
 scientific applications.
 
 1.  [Cartesian Gridding of Polar Radar
-    Data](Radx2Grid_Gridding_Options.md)
+    Data](Radx2Grid_Gridding_Options)
 2.  [Convective/Stratiform
-    Partitioning](Radx2Grid_Convective_Stratiform.md)
-3.  [Kdp Calculation](KDP_estimation.md)
+    Partitioning](Radx2Grid_Convective_Stratiform)
+3.  [Kdp Calculation](KDP_estimation)
 4.  [Rain Rate
-    Calculations](RadxRate_equations.md)
+    Calculations](RadxRate_equations)
 5.  [Attenuation
-    Correction](Estimated_Attenuation.md)
+    Correction](Estimated_Attenuation)
 6.  [Particle Identification using Fuzzy
-    Logic](RadxPid_fuzzylogic.md)
+    Logic](RadxPid_fuzzylogic)
 7.  [Quantitative Precipitation
-    Estimation](RadxQpe_expanded.md)
+    Estimation](RadxQpe_expanded)
 8.  [Velocity
-    Dealiasing](RadxDealias_James_and_Houze_2001.md)
+    Dealiasing](RadxDealias_James_and_Houze_2001)
 
 ## **LROSE Workshops**
 
@@ -324,25 +324,25 @@ scientific applications.
 
 - **Meeting Notes**
 - **[Pre-recorded
-  Videos](2021_Fall_Workshop_Videos.md)**
+  Videos](2021_Fall_Workshop_Videos)**
 - **[Session Recordings and
-  Slides](2021_Fall_Workshop_Sessions.md)**
+  Slides](2021_Fall_Workshop_Sessions)**
 
 ### LROSE AMS 2023 Workshop
 
 - **[Meeting
   Notes](../../blob/master/images/wiki_files/2023_LROSE_AMS_Workshop_Notes.pdf)**
 - **[Session Recordings and
-  Slides](2023_AMS_Workshop_Sessions.md)**
+  Slides](2023_AMS_Workshop_Sessions)**
 
 ### LROSE AMS 2025 Workshop
 
 - **[Meeting
   Notes](../../blob/master/images/wiki_files/2025_LROSE_AMS_Workshop_Notes.pdf)**
 - **[Session Recordings and
-  Slides](2025_AMS_Workshop_Sessions.md)**
+  Slides](2025_AMS_Workshop_Sessions)**
 
 ### LROSE 2025 Intermediate SAMURAI Workshop
 
 - **[Session Recordings and
-  Slides](2025_SAMURAI_Workshop_Sessions.md)**
+  Slides](2025_SAMURAI_Workshop_Sessions)**

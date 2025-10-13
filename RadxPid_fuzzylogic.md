@@ -37,7 +37,7 @@ corresponding PID value.
 ### **Fuzzy Logic in RadxPid**
 
 The membership functions and weights are all set in the [PID
-thresholds](RadxPid.md) file. Due to variations in the polarimetric responses of particles to
+thresholds](RadxPid) file. Due to variations in the polarimetric responses of particles to
 radar wavelength and transmission, different relationships are required
 for different radars (e.g., S- vs X-band, simultaneous vs alternating
 transmission). The following examples will all assume a [simultaneously

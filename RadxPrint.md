@@ -11,7 +11,7 @@ simplest, but most useful tools in the LROSE Toolbox.
 - If LROSE apps are not installed in your executable path, all you need to do is add the full path, e.g., `/usr/local/bin/RadxPrint -h`
 - For simplicity, this documentation assumes LROSE applications are installed in your executable path.
 - The Radx Engine that powers LROSE can handle 26 radar and lidar
-  **[formats](RadxConvert.md)** (and
+  **[formats](RadxConvert)** (and
   counting). To see if your data works with LROSE, first use RadxPrint
   to query the metadata.
 
@@ -67,5 +67,5 @@ feature of all the Radx engine tools.
 `RadxPrint -params RadxPrint.params -f /path/to/CfRadial_filename`
 
 Ifyou've seen enough metadata, you can move on to the next step of the
-workflow and **[RadxConvert](RadxConvert.md)** your data
+workflow and **[RadxConvert](RadxConvert)** your data
 to CfRadial exchange format.

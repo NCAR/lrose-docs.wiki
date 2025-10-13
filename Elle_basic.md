@@ -6,10 +6,10 @@ files are currently optimized to work on Unix systems. This workflow is
 one way to test that the applications have been installed properly.
 
 For more information, refer to the following pages on how LROSE
-[calculates KDP](KDP_estimation.md), estimates the [dominant PID
-category](RadxPid_fuzzylogic.md), calculates [rain
-rates](RadxRate_equations.md), and estimates the [surface precipitation
-rate](RadxQpe_expanded.md).
+[calculates KDP](KDP_estimation), estimates the [dominant PID
+category](RadxPid_fuzzylogic), calculates [rain
+rates](RadxRate_equations), and estimates the [surface precipitation
+rate](RadxQpe_expanded).
 
 #### **Run each program one by one on the command line**
 

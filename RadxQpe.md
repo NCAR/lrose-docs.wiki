@@ -18,7 +18,7 @@ constrain where data is reported.
 ### **Scientific Background**
 
 For a more detailed description on how RadxQpe works, please refer to
-[this page](RadxQpe_expanded.md).
+[this page](RadxQpe_expanded).
 
 ### **Prerequesites**
 

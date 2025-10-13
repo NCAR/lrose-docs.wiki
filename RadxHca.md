@@ -46,7 +46,7 @@ If sounding data varies in time, sounding data in a non-gridded data
 format (SPDB) will need to be ingested. SPDB data can come from either
 observations or numerical simulations (e.g., RAP or HRRR). For help
 converting soundings to this data format, please see the documentation
-[here](Storing_soundings_in_SPDB.md).
+[here](Storing_soundings_in_SPDB).
 
 ### **Parameter files**
 

@@ -12,9 +12,9 @@ dumping the contents of .nc files during intermediate steps, and which
 can be downloaded using [Homebrew](https://brew.sh/).
 
 For more information, refer to the following pages on how LROSE
-[calculates KDP](KDP_estimation.md), estimates the [dominant PID
-category](RadxPid_fuzzylogic.md), calculates [rain rates](RadxRate_equations.md), and
-estimates the [surface precipitation rate](RadxQpe_expanded.md).
+[calculates KDP](KDP_estimation), estimates the [dominant PID
+category](RadxPid_fuzzylogic), calculates [rain rates](RadxRate_equations), and
+estimates the [surface precipitation rate](RadxQpe_expanded).
 
 #### **Download parameter files**
 
@@ -30,7 +30,7 @@ estimates the [surface precipitation rate](RadxQpe_expanded.md).
 
 The user can create their own parameter files for each function as shown
 in this
-[example](RadxKdp.md#ensure-file-is-up-to-date),
+[example](RadxKdp#ensure-file-is-up-to-date),
 but then directories in each parameter file will need to be set
 manually. The environment files included in the elle_full.tar.gz file
 will set the directory structure with modifications to only two lines of
@@ -64,7 +64,7 @@ workspace.
 
 4.  In /elle_full/env_vars, set the coefficients for the rain rate
     equations. More information regarding the equations available in
-    LROSE are described on [this page](RadxRate_equations.md) and on
+    LROSE are described on [this page](RadxRate_equations) and on
     page 4 of this [AMS
     manuscript](https://ams.confex.com/ams/37RADAR/webprogram/Paper275705.html).
     The default Z-R relationship included in env_vars is from the [Mismo
@@ -85,7 +85,7 @@ workspace.
 
 2.  Download the [SRTM topography
     data](https://www.earthdata.nasa.gov/data/instruments/srtm/data-access-tools). More details on how to download the data using wget are shown in the [RadxBeamBlock
-    documentation](RadxBeamBlock.md#digital-elevation-model-data).
+    documentation](RadxBeamBlock#digital-elevation-model-data).
     *Note: the folder is approximately 22 GB.* 
 
 
@@ -201,15 +201,15 @@ except w wind and divergence should be populated.
 #### **RadxRate**
 
 1.  Ensure that you have the proper [pid_thresholds
-    file](RadxPid.md#pid-thresholds-file)
+    file](RadxPid#pid-thresholds-file)
     for your radar. Make any necessary modifications.
 
 <!-- -->
 
 2.  Make sure the filtering/processing parameters in
-    [RadxKdp](RadxKdp.md),
-    [RadxPid](RadxPid.md), and
-    [RadxRate](RadxRate.md) are appropriate
+    [RadxKdp](RadxKdp),
+    [RadxPid](RadxPid), and
+    [RadxRate](RadxRate) are appropriate
     for your needs.
 
 <!-- -->
@@ -257,7 +257,7 @@ except w wind and divergence should be populated.
     data. A tutorial on how to add and view retrieve/calculated
     variables in HawkEye such as the RATE variables, PID, etc., can be
     found
-    [here](HawkEye.md#adding-variables-to-hawkeye-parameter-file).
+    [here](HawkEye#adding-variables-to-hawkeye-parameter-file).
 
 ### **Run programs from a sample script**
 

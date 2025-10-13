@@ -7,14 +7,14 @@ precipitation rates.
 ### **Overview**
 
 RadxRate builds upon the capabilities of
-[RadxKdp](RadxKdp.md) and
-[RadxPid](RadxPid.md) by calculating hourly
+[RadxKdp](RadxKdp) and
+[RadxPid](RadxPid) by calculating hourly
 rain rates at each radar gate depending on the local PID category and
 polarimetric values. It shares parameters files with those two
 applications. RadxRate will calculate the rain rates with either raw or
 attenuated-corrected data; the user can choose the option they prefer.
 The three-dimensional rain rates produced by RadxRate can be then used
-in [RadxQpe](RadxQpe.md) to estimate the
+in [RadxQpe](RadxQpe) to estimate the
 rain rate closest to the surface, after accounting for beam blockage,
 noise, and clutter.
 
@@ -22,14 +22,14 @@ noise, and clutter.
 
 For more information regarding the different precipitation rate
 calculations that are available in LROSE, please refer to this
-[link](RadxRate_equations.md).
+[link](RadxRate_equations).
 
 Information about how attenuation is estimated from $`K_{DP}`$ for use
 in estimating the precipitation rate can be found
-[here](Estimated_Attenuation.md).
+[here](Estimated_Attenuation).
 
 Information on how to convert soundings into the Spdb format can be
-found [here](Storing_soundings_in_SPDB.md).
+found [here](Storing_soundings_in_SPDB).
 
 ### **Prerequesites**
 
@@ -67,7 +67,7 @@ If sounding data varies in time, sounding data in a non-gridded data
 format (SPDB) will need to be ingested. SPDB data can come from either
 observations or numerical simulations (e.g., RAP or HRRR). For
 additional information regarding this data format, please see the
-documentation [here](Storing_soundings_in_SPDB.md).
+documentation [here](Storing_soundings_in_SPDB).
 
 ### **Precipitation rate coefficients and thresholds**
 

@@ -23,7 +23,7 @@ page describes the conversion process.
 ### **Model Output**
 
 For more information on how to retrieve soundings from model output,
-please refer to the advanced [elle tutorial](Elle_basic_plus.md). In
+please refer to the advanced [elle tutorial](Elle_basic_plus). In
 particular, refer to step \#5 for downloading GFS output and step \#10
 for converting Grib2 files to MDV files (another gridded file format)
 and then SPDB files at each radar location. Note that the radar

@@ -9,7 +9,7 @@ size.
 Radx2Grid offers the option to setting fields to missing values where
 the data meet certain criteria. This option is turned on by setting
 *apply_censoring = TRUE* in the Radx2Grid [parameter
-file](Radx2Grid.md#the-radx2grid-parameter-file).
+file](Radx2Grid#the-radx2grid-parameter-file).
 For example, the user can quality control the files to include only the
 data that is most likely meteorological by censoring values based on
 $`\rho_{HV}`$ values or PID categories.

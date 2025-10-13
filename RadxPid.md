@@ -19,14 +19,14 @@ file.
 
 For more information on the fuzzy logic algorithm used to estimate the
 NCAR PID, please refer to [this
-page](RadxPid_fuzzylogic.md).
+page](RadxPid_fuzzylogic).
 
 Information about how attenuation is estimated from $`K_{DP}`$ for use
 in determining the PID can be found
-[here](Estimated_Attenuation.md).
+[here](Estimated_Attenuation).
 
 Information on how to convert soundings into the Spdb format can be
-found [here](Storing_soundings_in_SPDB.md).
+found [here](Storing_soundings_in_SPDB).
 
 ### **Prerequesites**
 
@@ -62,7 +62,7 @@ If sounding data varies in time, sounding data in a non-gridded data
 format (SPDB) will need to be ingested. SPDB data can come from either
 observations or numerical simulations (e.g., RAP or HRRR). For help
 converting soundings to this data format, please see the documentation
-[here](Storing_soundings_in_SPDB.md).
+[here](Storing_soundings_in_SPDB).
 
 ### **Parameter files**
 

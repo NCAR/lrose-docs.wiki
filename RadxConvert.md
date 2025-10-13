@@ -148,5 +148,5 @@ parameter file:
 `RadxConvert -f path/to/data/file_name -params $PWD/RadxConvert.params`
 
 If you've had enough of format conversion, you can move on to the next step
-of the workflow and **[display (HawkEye)](HawkEye.md)** your data in
+of the workflow and **[display (HawkEye)](HawkEye)** your data in
 CfRadial exchange format.

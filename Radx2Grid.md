@@ -27,22 +27,22 @@ and will be added to this documentation in the near future.
 > scanning radars such as ELDORA and the NOAA P-3 tail radar the current
 > interpolation method is not appropriate and Radx2Grid will not work
 > properly. [FRACTL (Fast Reorder and CEDRIC Technique in
-> LROSE)](FRACTL.md) will do both gridding
+> LROSE)](FRACTL) will do both gridding
 > and multi-Doppler synthesis for airborne radars.
 
 ### **Scientific Background**
 
 For more information about the convective stratiform separation
 algorithm in Radx2Grid, please refer to [this
-page](Radx2Grid_Convective_Stratiform.md).
+page](Radx2Grid_Convective_Stratiform).
 
 For more information about controlling the output in Radx2Grid, please
 refer to [this
-page](Radx2Grid_Controlling_Output.md).
+page](Radx2Grid_Controlling_Output).
 
 For more information about gridding methods (bilinear interpolation vs.
 spatial filtering), please refer to [this
-page](Radx2Grid_Gridding_Options.md).
+page](Radx2Grid_Gridding_Options).
 
 ### **Supported regular grids**
 
@@ -118,7 +118,7 @@ contains a single sweep.
 
 From here, you can read in the CfRadial or gridded netCDF file using
 Julia, Python, or other programming languages for further analysis.
-Additional LROSE tools including applications for **[QC](Main_Page.md#qc)**,
-**[Echo](Main_Page.md#echo)**, and
-**[Wind](Main_Page.md#wind)** can be
+Additional LROSE tools including applications for **[QC](Main_Page#qc)**,
+**[Echo](Main_Page#echo)**, and
+**[Wind](Main_Page#wind)** can be
 utilized for analysis.

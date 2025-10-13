@@ -225,7 +225,7 @@ month, and day (yyyymmdd) and contained in a netCDF file.
 ## **FRACTL Tutorial**
 
 This tutorial will look much like the [Quickstart
-guide](FRACTL.md#FRACTL_Quickstart_Guide)
+guide](FRACTL#fractl-quickstart-guide)
 above, but is designed for users to follow along with a very basic
 dataset and pre-configured parameter file.
 

@@ -36,7 +36,7 @@ RadxQpe takes advantage of the three-dimensional radar volume to look at
 different elevation angles in regions where terrain exists to find to
 elevation angles closest to but above ground level. This process is done
 by linking to the output from RadxBeamBlock in the RadxQpe [parameter
-file](RadxQpe.md#important-parameters). The
+file](RadxQpe#important-parameters). The
 default choice for the maximum fractional beam blockage is 0.25. While
 the estimated precipitation rate from lowest elevation angle in the
 RadxRate file (left image) is discontinuous, RadxQpe's estimate of
@@ -53,13 +53,13 @@ width="550" alt="Qpe_rhybrid_annotated2.png" />
 Factors that impact the signal quality include poor signal to noise
 ratios and the strength of the rain rate. If the input radar data
 includes the signal to noise ratio (SNR) as a variable, RadxQpe will use
-the [minimum threshold](RadxQpe.md#additional-parameters-to-edit)
+the [minimum threshold](RadxQpe#additional-parameters-to-edit)
 to determine if the data quality if sufficient or if data from a higher
 elevation angle is needed. If SNR doesn't exist, RadxQpe will calculate
 the SNR from the reflectivity field.
 
 RadxQpe also allows the user to set the [minimum valid precipitation
-rate](RadxQpe.md#additional-parameters-to-edit)
+rate](RadxQpe#additional-parameters-to-edit)
 (mm/hr). Any precipitation rates below this threshold will be set to 0.
 
 The two images below show the precipitation rate from RadxRate (left
@@ -80,7 +80,7 @@ increases with increasing range. Thus, at large distances from the
 radar, the 0.5º sweep is several km above the ground. Since RadxQpe aims
 to return the estimated *surface* precipitation, the user can set a
 [maximum beam
-height](RadxQpe.md#additional-parameters-to-edit)
+height](RadxQpe#additional-parameters-to-edit)
 above which the precipitation rate will be set to 0.
 
 The two images below show the precipitation rate from RadxRate (left

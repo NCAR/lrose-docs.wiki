@@ -11,7 +11,7 @@ data, and writes the results to a file.
 
 For more information on the James and Houze 2001 algorithm that
 RadxDealias is based on, please refer
-[here](RadxDealias_James_and_Houze_2001.md).
+[here](RadxDealias_James_and_Houze_2001).
 
 ### **Prerequesites**
 

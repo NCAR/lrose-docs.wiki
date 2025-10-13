@@ -15,10 +15,10 @@ theoretically from $`Z_H`$ and $`Z_{DR}`$.
 ### **Scientific Background**
 
 A detailed explanation of the procedure used to estimate $`K_{DP}`$ can
-be found [here](KDP_estimation.md).
+be found [here](KDP_estimation).
 
 Information about how attenuation is estimated from $`K_{DP}`$ can be
-found [here](Estimated_Attenuation.md).
+found [here](Estimated_Attenuation).
 
 ### **Prerequesites**
 

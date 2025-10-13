@@ -9,7 +9,7 @@ format. Precipitation is obtained either from previously-estimated rain
 rates or estimated from the reflectivity field.
 
 *Note: we recommend the use of
-[RateAccum](RateAccum.md) over PrecipAccum
+[RateAccum](RateAccum) over PrecipAccum
 as RateAccum has a better parameter structure.*
 
 ### **Prerequesites**

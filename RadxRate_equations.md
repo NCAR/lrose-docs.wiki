@@ -7,7 +7,7 @@ three-dimensional radar volume. RadxRate includes several equations for
 estimating precipitation rate, which can be tuned by the user for a
 specific environment and precipitation type. All coefficients for the
 equations are edited in the
-[rate](RadxRate.md#4.29_Rate-specific_parameter_file)
+[rate](RadxRate#4-rate-specific-parameter-file)
 parameter file. This page will walk through these equations.
 
 ##### **Polarimetric-based estimates**
@@ -68,7 +68,7 @@ KDP has been used to estimate precipitation due to its relationship to
 the rain water content that slows down the propagating wave. Benefits of
 R(KDP) algorithms include insensitivity to radar calibration,
 attenuation, partial beam blockage, and ground clutter ([Zrnić and
-Ryzhkov 1996](#references)), though [care must be taken](KDP_estimation.md) in the choice of filters used to calculate KDP and in Mie-scattering regimes. In RadxRate, R(KDP) takes the following form:
+Ryzhkov 1996](#references)), though [care must be taken](KDP_estimation) in the choice of filters used to calculate KDP and in Mie-scattering regimes. In RadxRate, R(KDP) takes the following form:
 
 <div style='text-align: center;'>
 

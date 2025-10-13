@@ -8,10 +8,10 @@ are currently optimized to work on Unix systems. This workflow is one
 way to test that the applications have been installed properly.
 
 For more information, refer to the following pages on how LROSE
-[calculates KDP](KDP_estimation.md), estimates the [dominant PID
-category](RadxPid_fuzzylogic.md), calculates [rain
-rates](RadxRate_equations.md), and estimates the [surface precipitation
-rate](RadxQpe_expanded.md).
+[calculates KDP](KDP_estimation), estimates the [dominant PID
+category](RadxPid_fuzzylogic), calculates [rain
+rates](RadxRate_equations), and estimates the [surface precipitation
+rate](RadxQpe_expanded).
 
 ### **Run each program one by one on the command line**
 
@@ -67,7 +67,7 @@ width="600" />
 
 6.  Download the [SRTM topography
     data](https://www.earthdata.nasa.gov/data/instruments/srtm/data-access-tools). More details on how to download the data using wget are shown in the [RadxBeamBlock
-    documentation](RadxBeamBlock.md#digital-elevation-model-data).
+    documentation](RadxBeamBlock#digital-elevation-model-data).
     *Note: the folder is approximately 22 GB.* 
 
 7.  In the params folder, modify line 53 of RadxBeamBlock.RCWF.new to
