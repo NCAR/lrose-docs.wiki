@@ -4,7 +4,7 @@ One important functionality of Radx2Grid is the ability to distinguish
 between convective stratiform and separation precipitation in gridded
 radar data. The algorithm is a modified version of the process described
 by [Steiner et al.
-(1995)](http://wiki.lrose.net/index.php/Radx2Grid_Convective_Stratiform#References),
+(1995)](#references),
 which analyzes the radar reflectivity field and flags grid points as
 convective or stratiform precipitation. Distinguishing between the two
 precipitation types is important due to the distinct profiles of
@@ -30,8 +30,7 @@ ways:
 2.  Texture: convective precipitation exhibits greater horizontal
     variability than stratiform precipitation
 
-As in [Steiner et al.
-(1995)](http://wiki.lrose.net/index.php/Radx2Grid_Convective_Stratiform#References),
+As in [Steiner et al. (1995)](#references),
 the first step identifies definite convection. This process is done by
 flagging all points that exceed a user-defined reflectivity threshold as
 convective (*conv_strat_dbz_threshold_for_definite_convection*; line
@@ -42,7 +41,7 @@ also flagged as convection (*conv_strat_convective_radius_km*; line
 2504).
 
 While [Steiner et al.
-(1995)](http://wiki.lrose.net/index.php/Radx2Grid_Convective_Stratiform#References)
+(1995)](#references)
 next identifies any remaining convection by calculating the reflectivity
 difference between a point and its neighbors, Radx2Grid instead analyzes
 the "texture" of the reflectivity field, which is defined as
@@ -57,7 +56,7 @@ defined as convection (*conv_strat_min_texture_for_convection*; line
 convective influence are also flagged as convection.
 
 Although [Steiner et al.
-(1995)](http://wiki.lrose.net/index.php/Radx2Grid_Convective_Stratiform#References)
+(1995)](#references)
 performs the aforementioned analysis at a single horizontal level,
 Radx2Grid uses a vertical layer of a user-defined depth to determine
 convective and stratiform precipitation (*conv_strat_min_valid_height*
@@ -75,12 +74,12 @@ threshold was 45 dBZ, the convective radius is 5 km, the minimum texture
 is 15 dBZ, and the texture radius is 7 km. Red regions indicate
 convective precipitation.
 
-<img src="Grid_tutorial_ref_leg.png" title="Grid_tutorial_ref_leg.png"
-width="275" alt="Grid_tutorial_ref_leg.png" /><img src="Grid_tutorial_ref_field.png"
+<img src="../lrose-docs/images/wiki_files/Grid_tutorial_ref_leg.png" title="Grid_tutorial_ref_leg.png"
+width="275" alt="Grid_tutorial_ref_leg.png" /><img src="../lrose-docs/images/wiki_files/Grid_tutorial_ref_field.png"
 title="Grid_tutorial_ref_field.png" width="275"
 alt="Grid_tutorial_ref_field.png" />
-<img src="Grid_tutorial_cs_leg.png" title="Grid_tutorial_cs_leg.png"
-width="275" alt="Grid_tutorial_cs_leg.png" /><img src="Grid_tutorial_cs_field.png" title="Grid_tutorial_cs_field.png"
+<img src="../lrose-docs/images/wiki_files/Grid_tutorial_cs_leg.png" title="Grid_tutorial_cs_leg.png"
+width="275" alt="Grid_tutorial_cs_leg.png" /><img src="../lrose-docs/images/wiki_files/Grid_tutorial_cs_field.png" title="Grid_tutorial_cs_field.png"
 width="275" alt="Grid_tutorial_cs_field.png" />
 
 ### **References**

@@ -1,3 +1,5 @@
+# Precipitation Relationships in LROSE
+
 ### **Overview**
 
 RadxRate estimates the precipitation rate at each gate within a
@@ -5,7 +7,7 @@ three-dimensional radar volume. RadxRate includes several equations for
 estimating precipitation rate, which can be tuned by the user for a
 specific environment and precipitation type. All coefficients for the
 equations are edited in the
-[rate](http://wiki.lrose.net/index.php/RadxRate#4.29_Rate-specific_parameter_file)
+[rate](RadxRate.md#4.29_Rate-specific_parameter_file)
 parameter file. This page will walk through these equations.
 
 ##### **Polarimetric-based estimates**
@@ -32,7 +34,7 @@ coefficients have been estimated for dry snow
 environment near Taiwan.
 
 <figure>
-<img src="Rate_rzh.png" title="Rate_rzh.png" width="600" />
+<img src="../lrose-docs/images/wiki_files/Rate_rzh.png" title="Rate_rzh.png" width="600" />
 <figcaption>Rate_rzh.png</figcaption>
 </figure>
 
@@ -52,11 +54,11 @@ $`R(Z,Z_{DR}) = aZ^bZ_{DR}^c`$
 
 An example of the estimated precipitation using coefficients from
 [Berkowitz et al.
-(2013)](http://wiki.lrose.net/index.php/RadxRate_equations#References)
+(2013)](#references)
 is shown below ($`R(Z,Z_{DR}) = 0.0067Z^{0.927}Z_{DR}^{-3.43}`$).
 
 <figure>
-<img src="Rate_rzhzdr.png" title="Rate_rzhzdr.png" width="600" />
+<img src="../lrose-docs/images/wiki_files/Rate_rzhzdr.png" title="Rate_rzhzdr.png" width="600" />
 <figcaption>Rate_rzhzdr.png</figcaption>
 </figure>
 
@@ -66,12 +68,7 @@ KDP has been used to estimate precipitation due to its relationship to
 the rain water content that slows down the propagating wave. Benefits of
 R(KDP) algorithms include insensitivity to radar calibration,
 attenuation, partial beam blockage, and ground clutter ([Zrnić and
-Ryzhkov
-1996](http://wiki.lrose.net/index.php/RadxRate_equations#References)),
-though [care must be
-taken](http://wiki.lrose.net/index.php/KDP_estimation) in the choice of
-filters used to calculate KDP and in Mie-scattering regimes. In
-RadxRate, R(KDP) takes the following form:
+Ryzhkov 1996](#references)), though [care must be taken](KDP_estimation.md) in the choice of filters used to calculate KDP and in Mie-scattering regimes. In RadxRate, R(KDP) takes the following form:
 
 <div style='text-align: center;'>
 
@@ -80,14 +77,12 @@ $`R(K_{DP}) = sign(K_{DP})a\left|K_{DP}\right|^b`$
 </div>
 
 An example of the estimated precipitation using coefficients from
-[Berkowitz et al.
-(2013)](http://wiki.lrose.net/index.php/RadxRate_equations#References)
-is shown below
+[Berkowitz et al. (2013)](#references) is shown below
 ($`R(K_{DP}) = sign(K_{DP})44.0\left|K_{DP}\right|^{0.822}`$). Note that
 R(KDP) output has more missing data than other algorithms.
 
 <figure>
-<img src="Rate_rkdp.png" title="Rate_rkdp.png" width="600" />
+<img src="../lrose-docs/images/wiki_files/Rate_rkdp.png" title="Rate_rkdp.png" width="600" />
 <figcaption>Rate_rkdp.png</figcaption>
 </figure>
 
@@ -104,17 +99,14 @@ $`R(K_{DP},Z_{DR}) = sign(K_{DP})a\left|K_{DP}\right|^bZ_{DR}^c`$
 </div>
 
 An example of the estimated precipitation using coefficients from
-[Bringi and Chandrasekar
-(2001)](http://wiki.lrose.net/index.php/RadxRate_equations#References)
-and [Brandes et al.
-(2002)](http://wiki.lrose.net/index.php/RadxRate_equations#References)
-is shown below
+[Bringi and Chandrasekar (2001)](#references) and [Brandes et al.
+(2002)](#references) is shown below
 ($`R(K_{DP},Z_{DR}) = sign(K_{DP})90.8\left|K_{DP}\right|^{0.93}Z_{DR}^{-2.86}`$).
 Note that R(KDP, ZDR) output has more missing data than other
 algorithms.
 
 <figure>
-<img src="Rate_rkdpzdr.png" title="Rate_rkdpzdr.png" width="600" />
+<img src="../lrose-docs/images/wiki_files/Rate_rkdpzdr.png" title="Rate_rkdpzdr.png" width="600" />
 <figcaption>Rate_rkdpzdr.png</figcaption>
 </figure>
 
@@ -134,12 +126,12 @@ step of RadxRate.
 The NCAR Hybrid method applies some of the aforementioned precipitation
 rate equations to different PID categories. The method is described in
 the logical decision tree below ([Dixon et al.
-2015](http://wiki.lrose.net/index.php/RadxRate_equations#References))
+2015](#references))
 and an example of output using the NCAR Hybrid method is also shown
 (right image).
 
-<img src="Ncar_hybrid.png" title="Ncar_hybrid.png" width="400"
-alt="Ncar_hybrid.png" /><img src="Rate_rhybrid_2.png" title="Rate_rhybrid_2.png" width="600"
+<img src="../lrose-docs/images/wiki_files/Ncar_hybrid.png" title="Ncar_hybrid.png" width="400"
+alt="Ncar_hybrid.png" /><img src="../lrose-docs/images/wiki_files/Rate_rhybrid_2.png" title="Rate_rhybrid_2.png" width="600"
 alt="Rate_rhybrid_2.png" />
 
 ###### **NCAR Weighted-PID**
@@ -148,12 +140,12 @@ The NCAR Weighted-PID method applies some of the aforementioned
 precipitation rate equations to different PID categories, which are
 weighted by the interest values assigned by the PID algorithm. The
 method is described in the logical decision tree below ([Dixon et al.
-2015](http://wiki.lrose.net/index.php/RadxRate_equations#References))
+2015](#references))
 and an example of the NCAR Weighted-PID method is also shown (right
 image).
 
-<img src="Pid_weighted.png" title="Pid_weighted.png" width="400"
-alt="Pid_weighted.png" /><img src="Rate_rpid.png" title="Rate_rpid.png" width="600"
+<img src="../lrose-docs/images/wiki_files/Pid_weighted.png" title="Pid_weighted.png" width="400"
+alt="Pid_weighted.png" /><img src="../lrose-docs/images/wiki_files/Rate_rpid.png" title="Rate_rpid.png" width="600"
 alt="Rate_rpid.png" />
 
 ###### **CSU HIDRO**
@@ -161,12 +153,11 @@ alt="Rate_rpid.png" />
 Like the NCAR Hybrid method, the CSU HIDRO method applies the
 aforementioned precipitation rate equations to different PID categories.
 The method is described in the logical decision tree below ([Cifelli et
-al.
-2011](http://wiki.lrose.net/index.php/RadxRate_equations#References))
+al. 2011](#references))
 and an example of the CSU HIDRO method is also shown (right image).
 
-<img src="Hidro_hybrid.jpg" title="Hidro_hybrid.jpg" width="550"
-alt="Hidro_hybrid.jpg" /><img src="Rate_rhidro.png" title="Rate_rhidro.png" width="600"
+<img src="../lrose-docs/images/wiki_files/Hidro_hybrid.jpg" title="Hidro_hybrid.jpg" width="550"
+alt="Hidro_hybrid.jpg" /><img src="../lrose-docs/images/wiki_files/Rate_rhidro.png" title="Rate_rhidro.png" width="600"
 alt="Rate_rhidro.png" />
 
 ###### **Bringi**
@@ -174,14 +165,10 @@ alt="Rate_rhidro.png" />
 Like the NCAR Hybrid method, the Bringi method applies the
 aforementioned precipitation rate equations to different PID categories.
 The method is described in the logical decision tree below ([Bringi et
-al.
-2009](http://wiki.lrose.net/index.php/RadxRate_equations#References))
-and an example of the Bringi method is also shown (right image). We note
-that the equations mentioned in the linked citation were optimized for a
-C-band radar.
+al. 2009](#references)) and an example of the Bringi method is also shown (right image). We note that the equations mentioned in the linked citation were optimized for a C-band radar.
 
-<img src="Bringi_hybrid.gif" title="Bringi_hybrid.gif" width="500"
-alt="Bringi_hybrid.gif" /><img src="Rate_rbringi.png" title="Rate_rbringi.png" width="600"
+<img src="../lrose-docs/images/wiki_files/Bringi_hybrid.gif" title="Bringi_hybrid.gif" width="500"
+alt="Bringi_hybrid.gif" /><img src="../lrose-docs/images/wiki_files/Rate_rbringi.png" title="Rate_rbringi.png" width="600"
 alt="Rate_rbringi.png" />
 
 ##### **References**

@@ -1,3 +1,5 @@
+# KDP Calculation in LROSE
+
 LROSE procedure to estimate $`K_{DP}`$ from $`\phi_{DP}`$
 
 ### **Overview**
@@ -10,7 +12,7 @@ pre-processed so that $`K_{DP}`$ is useful.
 
 The LROSE method for estimating $`K_{DP}`$ is based on an updated
 version of the technique developed by [Hubbert and Bringi
-(1995)](http://wiki.lrose.net/index.php/KDP_estimation#References).
+(1995)](#references).
 
 ### **Background and Objectives**
 
@@ -36,7 +38,7 @@ large compared to the radar wavelength, constructive and destructive
 interference in the backscattered signal due to resonance can produce
 local phase shifts that aren't directly related to the liquid water
 content slowing down the radar beam. Refer to Figure 3 of [Stepanian et
-al. (2016)](http://wiki.lrose.net/index.php/KDP_estimation#References)
+al. (2016)](#references)
 for a good visualization of Mie-scattering effects. Before $`K_{DP}`$ is
 calculated, these two issues need to be accounted for.
 

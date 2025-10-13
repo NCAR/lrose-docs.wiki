@@ -5,15 +5,11 @@ dominant particle type at every gate within the three-dimensional scan.
 The categorization is done by using a fuzzy logic algorithm, which
 describes the likelihood that different ranges of polarimetric variables
 are produced by different particles. RadxPid uses the method described
-by [Vivekanadan et al.
-(1999)](http://wiki.lrose.net/index.php/RadxPid_fuzzylogic#References)
-and this page will highlight the most important concepts in the
-algorithm.
+by [Vivekanadan et al. (1999)](#references) and this page will highlight the most important concepts in the algorithm.
 
 ### **Fuzzy Logic Basics**
 
-As described in [Vivekanadan et al.
-(1999)](http://wiki.lrose.net/index.php/RadxPid_fuzzylogic#References),
+As described in [Vivekanadan et al. (1999)](#references),
 fuzzy logic methods are similar to probabilistic methods in that they
 describe uncertainty on a scale from 0 to 1, except fuzzy logic
 categories do not have hard boundaries. For example, radar gates that
@@ -34,20 +30,19 @@ determined to be the dominant particle type and the gate is assigned the
 corresponding PID value.
 
 <figure>
-<img src="Fuzzy_logic_ex.png" title="Fuzzy_logic_ex.png" width="400" />
+<img src="../lrose-docs/images/wiki_files/Fuzzy_logic_ex.png" title="Fuzzy_logic_ex.png" width="400" />
 <figcaption>Fuzzy_logic_ex.png</figcaption>
 </figure>
 
 ### **Fuzzy Logic in RadxPid**
 
 The membership functions and weights are all set in the [PID
-thresholds](http://wiki.lrose.net/index.php/RadxPid#PID_thresholds_file)
-file. Due to variations in the polarimetric responses of particles to
+thresholds](RadxPid.md) file. Due to variations in the polarimetric responses of particles to
 radar wavelength and transmission, different relationships are required
 for different radars (e.g., S- vs X-band, simultaneous vs alternating
 transmission). The following examples will all assume a [simultaneously
 transmitting
-S-band](http://wiki.lrose.net/images/d/de/Pid_thresholds.sband.shv.txt)
+S-band](../lrose-docs/images/wiki_files/Pid_thresholds.sband.shv.txt)
 radar (e.g., WSR-88D).
 
 *Note: although no polarimetric membership functions are perfect, the
@@ -77,7 +72,7 @@ of the $`Z_H`$ range or that the decrease to 0 occurs linearly to end of
 the range.
 
 <figure>
-<img src="Hr_zh_sband_memfunc.png" title="Hr_zh_sband_memfunc.png"
+<img src="../lrose-docs/images/wiki_files/Hr_zh_sband_memfunc.png" title="Hr_zh_sband_memfunc.png"
 width="500" />
 <figcaption>Hr_zh_sband_memfunc.png</figcaption>
 </figure>
@@ -93,14 +88,14 @@ contrast to hail, which has $`Z_{DR}`$ values closer to 0 since hail is
 more spherical.
 
 <figure>
-<img src="Hr_zh_zdr_sband_memfunc.png"
+<img src="../lrose-docs/images/wiki_files/Hr_zh_zdr_sband_memfunc.png"
 title="Hr_zh_zdr_sband_memfunc.png" width="500" />
 <figcaption>Hr_zh_zdr_sband_memfunc.png</figcaption>
 </figure>
 
 An example of all the membership functions for $`Z_H`$-$`Z_{DR}`$ and
 $`Z_H`$-$`K_{DP}`$ are shown below ([Vivekanadan et al.
-1999](http://wiki.lrose.net/index.php/RadxPid_fuzzylogic#References)).
+1999](#references)).
 The amount of overlap between the different PID categories reinforces
 the need for the fuzzy logic algorithm. Many different hydrometeors have
 similar polarimetric values. Additional two-dimensional membership
@@ -108,8 +103,8 @@ functions exist for $`Z_H`$-$`LDR`$, $`Z_H`$-$`\rho_{HV}`$,
 $`Z_H`$-$`T`$, $`Z_H`$-$`\sigma(Z_{DR})`$, and
 $`Z_H`$-$`\sigma(\phi_{DP})`$.
 
-<img src="Memfunc_all.png" title="Memfunc_all.png" width="500"
-alt="Memfunc_all.png" /><img src="Memfunc_all_kdp.png" title="Memfunc_all_kdp.png" width="500"
+<img src="../lrose-docs/images/wiki_files/Memfunc_all.png" title="Memfunc_all.png" width="500"
+alt="Memfunc_all.png" /><img src="../lrose-docs/images/wiki_files/Memfunc_all_kdp.png" title="Memfunc_all_kdp.png" width="500"
 alt="Memfunc_all_kdp.png" />
 
 ### **Example**
@@ -121,7 +116,7 @@ indicate dry and wet snow and reflect the increasing beam height with
 range (note: this sweep is from a 1.5º elevation angle).
 
 <figure>
-<img src="Hawkeye_pid.png" title="Hawkeye_pid.png" width="700" />
+<img src="../lrose-docs/images/wiki_files/Hawkeye_pid.png" title="Hawkeye_pid.png" width="700" />
 <figcaption>Hawkeye_pid.png</figcaption>
 </figure>
 
