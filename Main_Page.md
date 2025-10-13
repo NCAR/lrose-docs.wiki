@@ -30,7 +30,7 @@ list to help build the LROSE community.
 
 [Help](http://lrose.net/help.html) can be obtained by posting issues
 directly to the [lrose-core](https://github.com/NCAR/lrose-core) GitHub
-repository, via our help mailing list, or Discourse user forum.
+repository, via our help mailing list, or [Discourse user forum](http://forum.lrose.net/).
 
 LROSE is a co-operative project between:
 
