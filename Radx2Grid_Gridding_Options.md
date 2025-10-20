@@ -20,9 +20,8 @@ points from the closest two azimuths from the next elevation angle, as
 illustrated in the cartoon below.
 
 <figure>
-<img src="../../blob/master/images/wiki_files/bilinear_cartoon.png" title="bilinear_cartoon.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Bilinear_cartoon.png" title="bilinear_cartoon.png"
 width="600" />
-<figcaption>bilinear_cartoon.png</figcaption>
 </figure>
 
 More information from NCAR:
@@ -44,9 +43,8 @@ More information from NCAR:
   close to the radar), some gates may never be used.
 
 <figure>
-<img src="../../blob/master/images/wiki_files/NPOL_OLYMPEX_20151114_083824_2panel_CART.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/NPOL_OLYMPEX_20151114_083824_2panel_CART.png"
 title="NPOL_OLYMPEX_20151114_083824_2panel_CART.png" width="600" />
-<figcaption>NPOL_OLYMPEX_20151114_083824_2panel_CART.png</figcaption>
 </figure>
 
 This was gridded using this
@@ -70,9 +68,8 @@ gates are averaged with the weighting function, as demonstrated in the
 cartoon below.
 
 <figure>
-<img src="../../blob/master/images/wiki_files/filtering_cartoon.png" title="filtering_cartoon.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/filtering_cartoon.png" title="filtering_cartoon.png"
 width="600" />
-<figcaption>filtering_cartoon.png</figcaption>
 </figure>
 
 More information from NCAR:
@@ -100,10 +97,9 @@ Here is an example using a 0.8 km search radius, and 0.5 km grid
 spacing:
 
 <figure>
-<img src="../../blob/master/images/wiki_files/NPOL_OLYMPEX_20151114_083824_2panel_REORDER_0.8RI.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/NPOL_OLYMPEX_20151114_083824_2panel_REORDER_0.8RI.png"
 title="NPOL_OLYMPEX_20151114_083824_2panel_REORDER_0.8RI.png"
 width="600" />
-<figcaption>NPOL_OLYMPEX_20151114_083824_2panel_REORDER_0.8RI.png</figcaption>
 </figure>
 
 And the same setup but with 1.5 km search radius (note the differences
@@ -111,10 +107,9 @@ in the intensity of the snow band at 1.0 km, and differences in the edge
 effects at far ranges at 4.5 km):
 
 <figure>
-<img src="../../blob/master/images/wiki_files/NPOL_OLYMPEX_20151114_083824_2panel_REORDER_1.5RI.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/NPOL_OLYMPEX_20151114_083824_2panel_REORDER_1.5RI.png"
 title="NPOL_OLYMPEX_20151114_083824_2panel_REORDER_1.5RI.png"
 width="600" />
-<figcaption>NPOL_OLYMPEX_20151114_083824_2panel_REORDER_1.5RI.png</figcaption>
 </figure>
 
 These were gridded using this

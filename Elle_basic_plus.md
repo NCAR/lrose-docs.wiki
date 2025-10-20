@@ -30,9 +30,8 @@ environment variables, the raw radar files, and a sample script that
 will run all the programs in one go.
 
 <figure>
-<img src="../../blob/master/images/Elle_sound_bb_dirs.png" title="Elle_sound_bb_dirs.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Elle_sound_bb_dirs.png" title="Elle_sound_bb_dirs.png"
 width="600" />
-<figcaption>Elle_sound_bb_dirs.png</figcaption>
 </figure>
 
 3.  In /elle_sound_bb/env_dirs, edit the directories (note: there is
@@ -137,40 +136,35 @@ tutorial, output from RadxQpe will look for the lowest elevation angle
 with \< 0.25 blockage.
 
 <figure>
-<img src="../../blob/master/images/Radxbeamblock_beame.png" title="Radxbeamblock_beame.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxbeamblock_beame.png" title="Radxbeamblock_beame.png"
 width="1000" />
-<figcaption>Radxbeamblock_beame.png</figcaption>
 </figure>
 
 Example of the reflectivity field displayed in HawkEye created by
 RadxConvert.
 
 <figure>
-<img src="../../blob/master/images/Radxconvert_dbz.png" title="Radxconvert_dbz.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxconvert_dbz.png" title="Radxconvert_dbz.png"
 width="1000" />
-<figcaption>Radxconvert_dbz.png</figcaption>
 </figure>
 
 Example of the Kdp field displayed in HawkEye created by RadxRate.
 
 <figure>
-<img src="../../blob/master/images/Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
-<figcaption>Radxrate_kdp.png</figcaption>
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
 </figure>
 
 Example of the hybrid rain rate field displayed in HawkEye created by
 RadxRate.
 
 <figure>
-<img src="../../blob/master/images/Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
 width="1000" />
-<figcaption>Radxrate_hybrid_low.png</figcaption>
 </figure>
 
 Example of the estimated surface rain rate field displayed in HawkEye
 created by RadxQpe.
 
 <figure>
-<img src="../../blob/master/images/Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
-<figcaption>Radxqpe_hybrid.png</figcaption>
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
 </figure>

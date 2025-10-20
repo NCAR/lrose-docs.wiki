@@ -80,9 +80,8 @@ convert all soundings for Denver from January 2021 to the SPDB format.
     from January 2021.
 
 <figure>
-<img src="../../blob/master/images/Nwssoundingingest_results.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Nwssoundingingest_results.png"
 title="Nwssoundingingest_results.png" width="600" />
-<figcaption>Nwssoundingingest_results.png</figcaption>
 </figure>
 
 7.  Use the application SpdbQuery to test that the data was converted
@@ -91,9 +90,8 @@ title="Nwssoundingingest_results.png" width="600" />
 `SpdbQuery -url /path/to/data/spdb -mode interval -start "2021 01 01 00 00 00" -end "2021 02 01 00 00 00"`
 
 <figure>
-<img src="../../blob/master/images/Spdbquery_results.png" title="Spdbquery_results.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Spdbquery_results.png" title="Spdbquery_results.png"
 width="200" />
-<figcaption>Spdbquery_results.png</figcaption>
 </figure>
 
 This data can now be used in RadxPid and RadxRate, after setting

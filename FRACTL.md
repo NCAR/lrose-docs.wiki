@@ -371,7 +371,7 @@ contains your FRACTL dual-Doppler analysis. An example of what you
 should see as viewed from NC Viewer is below:
 
 <figure>
-<img src="../../blob/master/images/wiki_files/FRACTL_output.png" title="FRACTL_output.png" />
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/FRACTL_output.png" title="FRACTL_output.png" />
 </figure>
 
 The left image is that of the U-component of the wind, the center image

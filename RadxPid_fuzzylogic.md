@@ -30,8 +30,7 @@ determined to be the dominant particle type and the gate is assigned the
 corresponding PID value.
 
 <figure>
-<img src="../../blob/master/images/wiki_files/Fuzzy_logic_ex.png" title="Fuzzy_logic_ex.png" width="400" />
-<figcaption>Fuzzy_logic_ex.png</figcaption>
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Fuzzy_logic_ex.png" title="Fuzzy_logic_ex.png" width="400" />
 </figure>
 
 ### **Fuzzy Logic in RadxPid**
@@ -72,9 +71,8 @@ of the $`Z_H`$ range or that the decrease to 0 occurs linearly to end of
 the range.
 
 <figure>
-<img src="../../blob/master/images/wiki_files/Hr_zh_sband_memfunc.png" title="Hr_zh_sband_memfunc.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Hr_zh_sband_memfunc.png" title="Hr_zh_sband_memfunc.png"
 width="500" />
-<figcaption>Hr_zh_sband_memfunc.png</figcaption>
 </figure>
 
 The remainder of the file describes the two-dimensional membership
@@ -88,9 +86,8 @@ contrast to hail, which has $`Z_{DR}`$ values closer to 0 since hail is
 more spherical.
 
 <figure>
-<img src="../../blob/master/images/wiki_files/Hr_zh_zdr_sband_memfunc.png"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Hr_zh_zdr_sband_memfunc.png"
 title="Hr_zh_zdr_sband_memfunc.png" width="500" />
-<figcaption>Hr_zh_zdr_sband_memfunc.png</figcaption>
 </figure>
 
 An example of all the membership functions for $`Z_H`$-$`Z_{DR}`$ and
@@ -103,8 +100,8 @@ functions exist for $`Z_H`$-$`LDR`$, $`Z_H`$-$`\rho_{HV}`$,
 $`Z_H`$-$`T`$, $`Z_H`$-$`\sigma(Z_{DR})`$, and
 $`Z_H`$-$`\sigma(\phi_{DP})`$.
 
-<img src="../../blob/master/images/wiki_files/Memfunc_all.png" title="Memfunc_all.png" width="500"
-alt="Memfunc_all.png" /><img src="../../blob/master/images/wiki_files/Memfunc_all_kdp.png" title="Memfunc_all_kdp.png" width="500"
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Memfunc_all.png" title="Memfunc_all.png" width="500"
+alt="Memfunc_all.png" /><img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Memfunc_all_kdp.png" title="Memfunc_all_kdp.png" width="500"
 alt="Memfunc_all_kdp.png" />
 
 ### **Example**
@@ -116,8 +113,7 @@ indicate dry and wet snow and reflect the increasing beam height with
 range (note: this sweep is from a 1.5º elevation angle).
 
 <figure>
-<img src="../../blob/master/images/wiki_files/Hawkeye_pid.png" title="Hawkeye_pid.png" width="700" />
-<figcaption>Hawkeye_pid.png</figcaption>
+<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Hawkeye_pid.png" title="Hawkeye_pid.png" width="700" />
 </figure>
 
 ### **References**
