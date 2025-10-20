@@ -48,8 +48,8 @@ title="NPOL_OLYMPEX_20151114_083824_2panel_CART.png" width="600" />
 </figure>
 
 This was gridded using this
-![<File:Radx2Grid.npol.olympex.cart.txt>](../../blob/master/images/wiki_files/Radx2Grid.npol.olympex.cart.txt "File:Radx2Grid.npol.olympex.cart.txt")
-parameters input file with 0.5 km grid spacing. For this type of
+[Radx2Grid parameter](../../blob/master/images/wiki_files/Radx2Grid.npol.olympex.cart.txt)
+input file with 0.5 km grid spacing. For this type of
 gridding it is important to consider the grid spacing and the number of
 points needed to result in a "valid" grid point.The lower the number of
 valid points, the more "marginal" points will be included. The relevant
