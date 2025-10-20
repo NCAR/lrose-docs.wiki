@@ -20,7 +20,7 @@ points from the closest two azimuths from the next elevation angle, as
 illustrated in the cartoon below.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Bilinear_cartoon.png" title="bilinear_cartoon.png"
+<img src="./files/Bilinear_cartoon.png" title="bilinear_cartoon.png"
 width="600" />
 </figure>
 
@@ -43,12 +43,12 @@ More information from NCAR:
   close to the radar), some gates may never be used.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/NPOL_OLYMPEX_20151114_083824_2panel_CART.png"
+<img src="./files/NPOL_OLYMPEX_20151114_083824_2panel_CART.png"
 title="NPOL_OLYMPEX_20151114_083824_2panel_CART.png" width="600" />
 </figure>
 
 This was gridded using this
-[Radx2Grid parameter](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/Radx2Grid.npol.olympex.cart.txt)
+[Radx2Grid parameter](./files/Radx2Grid.npol.olympex.cart.txt)
 input file with 0.5 km grid spacing. For this type of
 gridding it is important to consider the grid spacing and the number of
 points needed to result in a "valid" grid point.The lower the number of
@@ -68,7 +68,7 @@ gates are averaged with the weighting function, as demonstrated in the
 cartoon below.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Filtering_cartoon.png" title="filtering_cartoon.png"
+<img src="./files/Filtering_cartoon.png" title="filtering_cartoon.png"
 width="600" />
 </figure>
 
@@ -97,7 +97,7 @@ Here is an example using a 0.8 km search radius, and 0.5 km grid
 spacing:
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/NPOL_OLYMPEX_20151114_083824_2panel_REORDER_0.8RI.png"
+<img src="./files/NPOL_OLYMPEX_20151114_083824_2panel_REORDER_0.8RI.png"
 title="NPOL_OLYMPEX_20151114_083824_2panel_REORDER_0.8RI.png"
 width="600" />
 </figure>
@@ -107,13 +107,13 @@ in the intensity of the snow band at 1.0 km, and differences in the edge
 effects at far ranges at 4.5 km):
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/NPOL_OLYMPEX_20151114_083824_2panel_REORDER_1.5RI.png"
+<img src="./files/NPOL_OLYMPEX_20151114_083824_2panel_REORDER_1.5RI.png"
 title="NPOL_OLYMPEX_20151114_083824_2panel_REORDER_1.5RI.png"
 width="600" />
 </figure>
 
 These were gridded using this
-[Radx2Grid parameter](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/Radx2Grid.npol.olympex.reorder1.5.txt)
+[Radx2Grid parameter](./files/Radx2Grid.npol.olympex.reorder1.5.txt)
 input file with 0.5 km grid spacing and either 1.5 or 0.8 km
 for the reorder_search_radius_km. For this type of gridding, the search
 radius is critical and will have a large impact on the resulting grid, s

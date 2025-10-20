@@ -312,13 +312,13 @@ scientific applications.
 ### LROSE AMS 2020 Mini Workshop
 
 - **[Meeting
-  Notes](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/LROSE_AMS_2020_Mini-Workshop_Agenda.pdf)**
+  Notes](./files/LROSE_AMS_2020_Mini-Workshop_Agenda.pdf)**
 - **[LROSE Mini-Workshop
-  Slides](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/Mmbell_LROSE_AMSannual2020_small.pdf)**
+  Slides](./files/Mmbell_LROSE_AMSannual2020_small.pdf)**
 - **[LROSE Cyclone Multi-Doppler Tutorial
-  Slides](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/LROSE-CycloneDoppler_small.pdf)**
+  Slides](./files/LROSE-CycloneDoppler_small.pdf)**
 - **[Brief Hawkeye Tutorial
-  Slides](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/HawkEye_Tutorial.pdf)**
+  Slides](./files/HawkEye_Tutorial.pdf)**
 
 ### LROSE Fall 2021 Virtual Workshop
 
@@ -331,14 +331,14 @@ scientific applications.
 ### LROSE AMS 2023 Workshop
 
 - **[Meeting
-  Notes](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/2023_LROSE_AMS_Workshop_Notes.pdf)**
+  Notes](./files/2023_LROSE_AMS_Workshop_Notes.pdf)**
 - **[Session Recordings and
   Slides](2023_AMS_Workshop_Sessions)**
 
 ### LROSE AMS 2025 Workshop
 
 - **[Meeting
-  Notes](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/2025_LROSE_AMS_Workshop_Notes.pdf)**
+  Notes](./files/2025_LROSE_AMS_Workshop_Notes.pdf)**
 - **[Session Recordings and
   Slides](2025_AMS_Workshop_Sessions)**
 

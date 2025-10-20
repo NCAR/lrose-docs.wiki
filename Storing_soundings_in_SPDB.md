@@ -80,7 +80,7 @@ convert all soundings for Denver from January 2021 to the SPDB format.
     from January 2021.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Nwssoundingingest_results.png"
+<img src="./files/Nwssoundingingest_results.png"
 title="Nwssoundingingest_results.png" width="600" />
 </figure>
 
@@ -90,7 +90,7 @@ title="Nwssoundingingest_results.png" width="600" />
 `SpdbQuery -url /path/to/data/spdb -mode interval -start "2021 01 01 00 00 00" -end "2021 02 01 00 00 00"`
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Spdbquery_results.png" title="Spdbquery_results.png"
+<img src="./files/Spdbquery_results.png" title="Spdbquery_results.png"
 width="200" />
 </figure>
 

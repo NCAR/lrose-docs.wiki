@@ -81,8 +81,8 @@ by RadxConvert on Linux and Mac (dmg) operating systems, respectively:
 `HawkEye -f $PWD/output/20161006/*`
 `/Applications/HawkEye.app/Contents/MacOS/HawkEye -f $PWD/output/20161006/*`
 
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Qs_hawkeye_ref.png" title="Qs_hawkeye_ref.png" width="550"
-alt="Qs_hawkeye_ref.png" /><img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Qs_hawkeye_vel.png" title="Qs_hawkeye_vel.png" width="550"
+<img src="./files/Qs_hawkeye_ref.png" title="Qs_hawkeye_ref.png" width="550"
+alt="Qs_hawkeye_ref.png" /><img src="./files/Qs_hawkeye_vel.png" title="Qs_hawkeye_vel.png" width="550"
 alt="Qs_hawkeye_vel.png" />
 
 #### **Grid the data into Cartesian space**
@@ -125,8 +125,8 @@ ncf_20161006_191339.nc in the grid’ subdirectory. From here, you can
 read in the CfRadial or gridded netCDF file using Julia, Python, or
 other programming language for further analysis.
 
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Qs_ncview_lg_ref.png" title="Qs_ncview_lg_ref.png" width="275"
-alt="Qs_ncview_lg_ref.png" /><img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Qs_ncview_ref.png" title="Qs_ncview_ref.png" width="300"
-alt="Qs_ncview_ref.png" /><img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Qs_ncview_lg_vel.png" title="Qs_ncview_lg_vel.png" width="275"
-alt="Qs_ncview_lg_vel.png" /><img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Qs_ncview_vel.png" title="Qs_ncview_vel.png" width="300"
+<img src="./files/Qs_ncview_lg_ref.png" title="Qs_ncview_lg_ref.png" width="275"
+alt="Qs_ncview_lg_ref.png" /><img src="./files/Qs_ncview_ref.png" title="Qs_ncview_ref.png" width="300"
+alt="Qs_ncview_ref.png" /><img src="./files/Qs_ncview_lg_vel.png" title="Qs_ncview_lg_vel.png" width="275"
+alt="Qs_ncview_lg_vel.png" /><img src="./files/Qs_ncview_vel.png" title="Qs_ncview_vel.png" width="300"
 alt="Qs_ncview_vel.png" />

@@ -23,7 +23,7 @@ raw radar file, and a sample script that will run all the programs in
 one go.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Elle_basic_ls.png" title="Elle_basic_ls.png" width="600" />
+<img src="./files/Elle_basic_ls.png" title="Elle_basic_ls.png" width="600" />
 </figure>
 
 3.  In /elle_basic/env_dirs, edit the directories (note: there is
@@ -93,21 +93,21 @@ during each step. Example of the reflectivity field displayed in HawkEye
 created by RadxConvert.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxconvert_dbz.png" title="Radxconvert_dbz.png"
+<img src="./files/Radxconvert_dbz.png" title="Radxconvert_dbz.png"
 width="1000" />
 </figure>
 
 Example of the Kdp field displayed in HawkEye created by RadxRate.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
+<img src="./files/Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
 </figure>
 
 Example of the hybrid rain rate field displayed in HawkEye created by
 RadxRate.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
+<img src="./files/Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
 width="1000" />
 </figure>
 
@@ -115,5 +115,5 @@ Example of the estimated surface rain rate field displayed in HawkEye
 created by RadxQpe.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
+<img src="./files/Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
 </figure>

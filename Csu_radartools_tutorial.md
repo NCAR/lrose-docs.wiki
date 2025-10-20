@@ -111,7 +111,7 @@ SNR: Signal to noise ratio
 
 Do some quality control using PyART and CSU_Radartools.</br>
 Here is the original reflectivity field:
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_origDZ.png" title="SEAPOL_example_origDZ.png"
+<img src="./files/SEAPOL_example_origDZ.png" title="SEAPOL_example_origDZ.png"
 width="600" alt="SEAPOL_example_origDZ.png" />
 
 #### Special handling for SEA-POL
@@ -135,7 +135,7 @@ if len(jumps):
 ```
 
 The new reflectivity field is now masked over the wheelhouse:
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_blankDZ.png" title="SEAPOL_example_blankDZ.png"
+<img src="./files/SEAPOL_example_blankDZ.png" title="SEAPOL_example_blankDZ.png"
 width="600" alt="SEAPOL_example_blankDZ.png" />
 
 The correlation coefficient is incorrect, but we can calculate it from UNKNONW_ID_82 field.
@@ -227,7 +227,7 @@ new_var_mask = np.logical_or(old_var_mask, sdp_mask)
 radar.fields['DBZ']['data'].mask = new_var_mask
 ```
 
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_sdpDZ.png" title="SEAPOL_example_sdpDZ.png"
+<img src="./files/SEAPOL_example_sdpDZ.png" title="SEAPOL_example_sdpDZ.png"
 width="600" alt="SEAPOL_example_sdpDZ.png" />
 Well that didn't get us vary far (this is not unexpected given the RF
 interference with this particular dataset). But we have other tools at
@@ -243,7 +243,7 @@ found that 0.35 is an ok threshold for now.
 sq_mask = radar.fields['SQI']['data'] < 0.35
 ```
 
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_sqDZ.png" title="SEAPOL_example_sqDZ.png"
+<img src="./files/SEAPOL_example_sqDZ.png" title="SEAPOL_example_sqDZ.png"
 width="600" alt="SEAPOL_example_sqDZ.png" />
 And for the heck of it, Rho_hv threshold of 0.8 for that extra little
 bit.
@@ -265,7 +265,7 @@ already applied).
 mask_ds = csu_misc.despeckle(dz_um, ngates=4)
 ```
 
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_despeckDZ.png"
+<img src="./files/SEAPOL_example_despeckDZ.png"
 title="SEAPOL_example_despeckDZ.png" width="600"
 alt="SEAPOL_example_despeckDZ.png" />
 
@@ -336,12 +336,12 @@ zcorr, satt, zaa = csu_atten_corr.calc_atten(radar.fields['DBZ']['data'], 
 <tbody>
 <tr>
 <td><figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_despeckDZ.png"
+<img src="./files/SEAPOL_example_despeckDZ.png"
 title="SEAPOL_example_despeckDZ.png" width="600" />
 <figcaption>SEAPOL_example_despeckDZ.png</figcaption>
 </figure></td>
 <td><figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_attenDZ.png" title="SEAPOL_example_attenDZ.png"
+<img src="./files/SEAPOL_example_attenDZ.png" title="SEAPOL_example_attenDZ.png"
 width="600" />
 <figcaption>SEAPOL_example_attenDZ.png</figcaption>
 </figure></td>
@@ -370,12 +370,12 @@ zdrcorr, sadptt, zdpa = csu_atten_corr.calc_atten(radar.fields['ZDR']['data'
 <tbody>
 <tr>
 <td><figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_ZDR.png" title="SEAPOL_example_ZDR.png"
+<img src="./files/SEAPOL_example_ZDR.png" title="SEAPOL_example_ZDR.png"
 width="600" />
 <figcaption>SEAPOL_example_ZDR.png</figcaption>
 </figure></td>
 <td><figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_attenDR.png" title="SEAPOL_example_attenDR.png"
+<img src="./files/SEAPOL_example_attenDR.png" title="SEAPOL_example_attenDR.png"
 width="600" />
 <figcaption>SEAPOL_example_attenDR.png</figcaption>
 </figure></td>
@@ -414,17 +414,17 @@ corr_vel_region = pyart.correct.dealias_region_based(radar,vel_field='VEL',nyqui
 <tbody>
 <tr>
 <td><figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_VEL.png" title="SEAPOL_example_VEL.png"
+<img src="./files/SEAPOL_example_VEL.png" title="SEAPOL_example_VEL.png"
 width="600" />
 <figcaption>SEAPOL_example_VEL.png</figcaption>
 </figure></td>
 <td><figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_unwrapCV.png"
+<img src="./files/SEAPOL_example_unwrapCV.png"
 title="SEAPOL_example_unwrapCV.png" width="600" />
 <figcaption>SEAPOL_example_unwrapCV.png</figcaption>
 </figure></td>
 <td><figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/SEAPOL_example_regionCV.png"
+<img src="./files/SEAPOL_example_regionCV.png"
 title="SEAPOL_example_regionCV.png" width="600" />
 <figcaption>SEAPOL_example_regionCV.png</figcaption>
 </figure></td>

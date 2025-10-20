@@ -30,7 +30,7 @@ environment variables, the raw radar files, and a sample script that
 will run all the programs in one go.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Elle_sound_bb_dirs.png" title="Elle_sound_bb_dirs.png"
+<img src="./files/Elle_sound_bb_dirs.png" title="Elle_sound_bb_dirs.png"
 width="600" />
 </figure>
 
@@ -136,7 +136,7 @@ tutorial, output from RadxQpe will look for the lowest elevation angle
 with \< 0.25 blockage.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxbeamblock_beame.png" title="Radxbeamblock_beame.png"
+<img src="./files/Radxbeamblock_beame.png" title="Radxbeamblock_beame.png"
 width="1000" />
 </figure>
 
@@ -144,21 +144,21 @@ Example of the reflectivity field displayed in HawkEye created by
 RadxConvert.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxconvert_dbz.png" title="Radxconvert_dbz.png"
+<img src="./files/Radxconvert_dbz.png" title="Radxconvert_dbz.png"
 width="1000" />
 </figure>
 
 Example of the Kdp field displayed in HawkEye created by RadxRate.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
+<img src="./files/Radxrate_kdp.png" title="Radxrate_kdp.png" width="1000" />
 </figure>
 
 Example of the hybrid rain rate field displayed in HawkEye created by
 RadxRate.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
+<img src="./files/Radxrate_hybrid_low.png" title="Radxrate_hybrid_low.png"
 width="1000" />
 </figure>
 
@@ -166,5 +166,5 @@ Example of the estimated surface rain rate field displayed in HawkEye
 created by RadxQpe.
 
 <figure>
-<img src="https://raw.githubusercontent.com/NCAR/lrose-docs/refs/heads/master/images/wiki_files/Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
+<img src="./files/Radxqpe_hybrid.png" title="Radxqpe_hybrid.png" width="1000" />
 </figure>
