@@ -41,7 +41,7 @@ radar wavelength and transmission, different relationships are required
 for different radars (e.g., S- vs X-band, simultaneous vs alternating
 transmission). The following examples will all assume a [simultaneously
 transmitting
-S-band](../../blob/master/images/wiki_files/Pid_thresholds.sband.shv.txt)
+S-band](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/Pid_thresholds.sband.shv.txt)
 radar (e.g., WSR-88D).
 
 *Note: although no polarimetric membership functions are perfect, the

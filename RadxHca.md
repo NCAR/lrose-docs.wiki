@@ -35,10 +35,10 @@ Set this to a file suitable for the radar transmit mode and wavelength:
 
 | Wavelength | Transmit mode | thresholds_file_example |
 |----|----|----|
-| S-band | Simultaneous | **[pid_thresholds.sband.shv](../../blob/master/images/wiki_files/Pid_thresholds.sband.shv.txt)** |
-| S-band | Alternating | **[pid_thresholds.sband.alt](../../blob/master/images/wiki_files/Pid_thresholds.sband.alt.txt)** |
-| C-band | Simultaneous | **[pid_thresholds.cband.shv](../../blob/master/images/wiki_files/Pid_thresholds.cband.shv.txt)** |
-| X-band | Simultaneous | **[pid_thresholds.xband.shv](../../blob/master/images/wiki_files/Pid_thresholds.xband.shv.txt)** |
+| S-band | Simultaneous | **[pid_thresholds.sband.shv](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/Pid_thresholds.sband.shv.txt)** |
+| S-band | Alternating | **[pid_thresholds.sband.alt](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/Pid_thresholds.sband.alt.txt)** |
+| C-band | Simultaneous | **[pid_thresholds.cband.shv](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/Pid_thresholds.cband.shv.txt)** |
+| X-band | Simultaneous | **[pid_thresholds.xband.shv](https://github.com/NCAR/lrose-docs/blob/master/images/wiki_files/Pid_thresholds.xband.shv.txt)** |
 
 ### **Sounding data**
 
