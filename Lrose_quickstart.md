@@ -50,7 +50,8 @@ resides.
 LROSE can handle 24 radar and lidar formats (and counting). To see if
 your data works with LROSE, first use RadxPrint to print the metadata.
 
-The following instructions assume you are using the LROSE binaries. If
+The following instructions assume that the LROSE applications are added 
+to your path. Add the full path to the applications if needed. If
 you are using your own data, replace the name of the file. The -f flag
 tells LROSE to use the FILELIST mode, where the path to the file is
 provided (the wildcard symbol \* can be used to link to multiple files).
@@ -75,11 +76,13 @@ be written.
 #### **Display the data in HawkEye**
 
 HawkEye is a next generation data display that will eventually include
-editing capabilities. Use HawkEye to view the CfRadial files generated
-by RadxConvert on Linux and Mac (dmg) operating systems, respectively:
+editing capabilities. An example parameter file for HawkEye can be downloaded from [here](./files/HawkEye.params.gen). 
+Use HawkEye to view the CfRadial files generated
+by RadxConvert using the packaged application or Mac OS DMG, respectively:
 
-`HawkEye -f $PWD/output/20161006/*`
-`/Applications/HawkEye.app/Contents/MacOS/HawkEye -f $PWD/output/20161006/*`
+`HawkEye -params /path/to/HawkEye.params.gen -f $PWD/output/20161006/*`
+
+`/Applications/HawkEye.app/Contents/MacOS/HawkEye -params /path/to/HawkEye.params.gen -f $PWD/output/20161006/*`
 
 <img src="./files/Qs_hawkeye_ref.png" title="Qs_hawkeye_ref.png" width="550"
 alt="Qs_hawkeye_ref.png" /><img src="./files/Qs_hawkeye_vel.png" title="Qs_hawkeye_vel.png" width="550"
