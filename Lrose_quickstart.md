@@ -1,6 +1,6 @@
-### **LROSE quickstart tutorial**
+### **LROSE Quickstart Tutorial**
 
-Follow these steps to get up and running quickly with LROSE, and then
+Download a provided sample file and follow these steps to get up and running quickly with LROSE, and then
 continue through the documentation for more details about LROSE
 software.
 
@@ -34,7 +34,7 @@ found on the [GitHub release
 page](https://github.com/NCAR/lrose-core/releases) for each release of
 LROSE.
 
-#### **Get some data**
+#### **Download some data**
 
 A sample NEXRAD level II file is available
 [here](http://lrose.net/downloads/Level2_KAMX_20161006_1906.ar2v) for

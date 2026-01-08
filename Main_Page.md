@@ -3,14 +3,14 @@
 ### **Overview**
 
 <figure>
-  <img align=right width="200" alt="Rosa Laguna 2022-07-06 6687" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Rosa_Laguna_2022-07-06_6687.jpg/512px-Rosa_Laguna_2022-07-06_6687.jpg?20220725132941"/> 
+  <img align=right width="200" alt="Rosa Laguna 2022-07-06 6687" src="./files/Laguna_rose.jpg"/> 
 </figure>
 
 <!--- ADD CAPTION!!!
 Salicyna, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0, via Wikimedia Commons.
 -->
 
-The current LROSE release is called **“Laguna”** (a versatile climbing rose) and encompasses six key toolsets that define a core lidar/radar workflow: *[Convert](#convert), [Display](#display), [QC](#quality-control), [Grid](#grid), [Echo](#echo), and [Winds](#wind).* **Laguna** focuses on high-quality, well-tested, well-maintained and well-documented key applications as ‘building blocks’, allowing users to assemble trusted, reproducible workflows to accomplish more complex scientific tasks. 
+The current LROSE release is called **“Laguna”** (a versatile climbing rose, [image source](https://commons.wikimedia.org/wiki/File:Rosa_Laguna_2022-07-06_6687.jpg)) and encompasses six key toolsets that define a core lidar/radar workflow: *[Convert](#convert), [Display](#display), [QC](#quality-control), [Grid](#grid), [Echo](#echo), and [Winds](#wind).* **Laguna** focuses on high-quality, well-tested, well-maintained and well-documented key applications as ‘building blocks’, allowing users to assemble trusted, reproducible workflows to accomplish more complex scientific tasks. 
 
 Some highlights for Colette:
 
@@ -154,8 +154,7 @@ access or setting up a classroom exercise or workshop.
 
 #### Quick Start Tutorial
 
-The tutorial below provides an introductory guide to using LROSE,
-including printing metadata, format conversion to CfRadial, opening the
+The tutorial below provides an introductory guide to using LROSE. A sample NEXRAD data file is provided and tasks include printing metadata, format conversion to CfRadial, opening the
 data in HawkEye, regridding the data from a polar to Cartesian grid, and
 saving a parameter file.
 
