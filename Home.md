@@ -247,10 +247,10 @@ In the current release, the following tools are available:
   Identify mesocyclones in radar data
 - **[QpeVerify](QpeVerify)** - Compare
   radar-derived and observed precipitation accumulation
-- **[RefractCompute](RefractCompute)** -
-  Compute refractivity
 - **[RefractCalib](RefractCalib)** -
   Create calibration file used by RefractCompute
+- **[RefractCompute](RefractCompute)** -
+  Compute refractivity
 - **[CalcMoisture](CalcMoisture)** -
   Calculate moisture fields from refractivity
 - **[Titan](Titan)** - Thunderstorm
