@@ -12,7 +12,7 @@ the storms and forecasts their position using extrapolation.
 
 The following items are required:
 
-- Radar data (MDV format)
+- Gridded radar data (MDV format)
 
 ### **Parameter file**
 
@@ -42,13 +42,30 @@ Program mode of operation
 
 Data input
 
-- input_url: path to MDV files
+- input_url: path to gridded MDV files
 
 Data fields in input files
 
 - dbz_field: name or field number of the reflectivity field
 - vel_available: indicate whether velocity data is available
 - vel_field: name or field number of the velocity field
+
+Storm Identification Parameters
+
+- low_dbz_threshold: storms are defined as regions with reflectivity values in excess of this value
+- high_dbz_threshold: The reflectivity histograms will have a range from the low_dbz_threshold to the high_dbz_threshold
+
+Option to use dual Thresholds
+
+- use_dual_threshold: perform secondary search for regions surpassing a second threshold, which will break original storm into secondary areas
+- dual_threshold: secondary DBZ threshold, minimum fraction and area values
+
+Limits to base, top, storm size
+
+- base_threshold: storms identification only performed above this altitude (km)
+- top_threshold: upper altitude for storm identification
+- min_storm_size: minimum storm size (km^2 or km^3)
+- max_storm_size: maximum storm size
 
 Vertical profile - sounding
 
