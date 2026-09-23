@@ -24,7 +24,7 @@ Some highlights for Colette:
 Colette can be compiled in C++ for native apps on Linux or Mac.
 Preliminary support is available for some tools on Windows.
 
-We encourage users to [register](http://lrose.net/register.html) in
+We encourage users to [register](https://docs.google.com/forms/d/e/1FAIpQLScx_X7RUPuRC4PPA3kGD3ismFptOBwWKeTabRsBLGy9h5f3Nw/viewform?usp=dialog) in
 order to receive critical software updates, and sign up for the mailing
 list to help build the LROSE community.
 
