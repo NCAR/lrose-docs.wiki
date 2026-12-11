@@ -12,7 +12,7 @@ Salicyna, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0, via Wikim
 
 The current LROSE release is called **“Laguna”** (a versatile climbing rose, [image source](https://commons.wikimedia.org/wiki/File:Rosa_Laguna_2022-07-06_6687.jpg)) and encompasses six key toolsets that define a core lidar/radar workflow: *[Convert](#convert), [Display](#display), [QC](#quality-control), [Grid](#grid), [Echo](#echo), and [Winds](#wind).* **Laguna** focuses on high-quality, well-tested, well-maintained and well-documented key applications as ‘building blocks’, allowing users to assemble trusted, reproducible workflows to accomplish more complex scientific tasks. 
 
-Some highlights for Colette:
+Some highlights for Laguna:
 
 - The cmake build option now supports qt6.
 - Packages are available for Centos, Ubuntu, Fedora 37, 38, 39, Alma
@@ -21,7 +21,7 @@ Some highlights for Colette:
 - HawkEdit is now a beta version, and has undergone considerable testing
   from users.
 
-Colette can be compiled in C++ for native apps on Linux or Mac.
+Laguna can be compiled in C++ for native apps on Linux or Mac.
 Preliminary support is available for some tools on Windows.
 
 We encourage users to [register](https://docs.google.com/forms/d/e/1FAIpQLScx_X7RUPuRC4PPA3kGD3ismFptOBwWKeTabRsBLGy9h5f3Nw/viewform?usp=dialog) in
@@ -347,3 +347,8 @@ scientific applications.
 
 - **[Session Recordings and
   Slides](2025_SAMURAI_Workshop_Sessions)**
+
+### LROSE 2026 Intermediate TITAN Workshop
+
+- **[Session Recordings and
+  Slides](2026_TITAN_Workshop_Sessions)**
