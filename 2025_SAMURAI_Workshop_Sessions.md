@@ -1,4 +1,4 @@
-# 2025 LROSE SAMURAI Intermediate Workshop
+# 2025 LROSE Intermediate SAMURAI Workshop
 
 ### **Overview**
 
